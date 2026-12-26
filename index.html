@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Playbook Vival R23–R30</title>
-<meta name="claude:search" content="Playbook em português e inglês, com botão de idioma, para os rounds 23 a 30 do Vival no Myth War Online. A pessoa escolhe o round numa fileira de pedras rúnicas, segue as ações de cada turno, marca o que já fez e copia o resumo para o time. Visual de noite na floresta com dourado e pergaminho. Também é um guia, strategy guide ou cola de batalha.">
+<meta name="claude:search" content="Playbook em português e inglês, com botão de idioma, para os rounds 23 a 30 do Vival no Myth War Online, com um bestiário pesquisável dos inimigos. A pessoa escolhe o round numa fileira de pedras rúnicas, segue as ações de cada turno, marca o que já fez e copia o resumo para o time. Visual de noite na floresta com dourado e pergaminho. Também é um guia, strategy guide ou cola de batalha.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&family=Nunito:wght@400;600;800&family=VT323&display=swap">
 <style>
 :root{color-scheme:dark;--night:#04121d;--deep:#0a2230;--line:#2a4a55;--ink:#f4efe0;--soft:#b9c6c3;--gold:#dcb673;--paper:#f3ecdb;--brown:#2e2313;--umber:#6d5227;--ctl:#7fd0b2;--mana:#dcb673;--def:#93b9ea;--pet:#e79a86}
@@ -20,12 +20,15 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 <style>
 header{position:relative;isolation:isolate;overflow:hidden;background:#0a2c39}
 header>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-header .in{position:relative;width:100%;display:flex;flex-direction:column;min-height:clamp(330px,46vh,430px);padding-top:clamp(28px,5vw,52px)}
-@media(max-width:560px){header .in{padding-top:70px}header .in p{max-width:290px;font-size:16px}}
+header .in{position:relative;width:100%;display:flex;flex-direction:column;min-height:clamp(360px,48vh,450px);padding-top:clamp(82px,9vw,92px)}
+@media(max-width:560px){header .in{padding-top:76px}header .in p{max-width:290px;font-size:16px}}
 h1{font-size:clamp(42px,7vw,68px);text-shadow:0 2px 18px #04121d}
 header p{margin-top:10px;max-width:44ch;font-size:17px;text-shadow:0 1px 10px #04121d}
 .lg{position:absolute;top:14px;right:clamp(16px,5vw,56px);display:flex;border:1px solid var(--gold);border-radius:8px;overflow:hidden;background:#04121dcc}
 .lg button{width:46px;font-weight:800;color:var(--gold)}.lg button[aria-pressed=true]{background:var(--gold);color:#04121d}.lg button:focus-visible{outline-offset:-4px}
+.tb{position:absolute;top:14px;left:clamp(16px,5vw,56px);display:flex;gap:22px}.tb button{padding:0;font-weight:800;font-size:17px;color:var(--ink);border-bottom:3px solid transparent;text-shadow:0 1px 8px #04121d}.tb button:hover{border-color:#dcb67388}.tb button[aria-current=true]{color:var(--gold);border-color:var(--gold)}
+.bp,[data-view=b] :is(#nav,#fight,#cola,#prep,#conf,header p:not(.bp)),body:not([data-view=b]) #best{display:none}[data-view=b] .bp{display:block}
+[data-view=b] header .in{min-height:250px}
 nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,1.4vw,16px);align-items:end;margin-top:auto;padding-top:26px}
 nav button{padding:0;height:88px;font:clamp(25px,4vw,36px)/1 VT323,monospace;color:#d9e2da;background:linear-gradient(100deg,#50707a,#2b4650 60%,#1c333d);clip-path:polygon(14% 12%,46% 0,84% 7%,100% 34%,96% 100%,3% 100%,0 40%);transition:height .2s}
 nav button:nth-child(even){clip-path:polygon(8% 20%,38% 3%,72% 0,97% 20%,100% 100%,0 100%,2% 52%)}
@@ -39,7 +42,7 @@ nav button:focus-visible{outline:0;text-decoration:underline;text-underline-offs
 <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#04121d"/><stop offset="1" stop-color="#1d6464"/></linearGradient><linearGradient id="mo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbeec7"/><stop offset="1" stop-color="#d9ae62"/></linearGradient></defs>
 <rect width="1200" height="430" fill="url(#sk)"/>
 <circle cx="880" cy="165" r="150" fill="#e9c988" opacity=".1"/><circle cx="880" cy="165" r="104" fill="url(#mo)"/><g fill="#c89d56" opacity=".45"><ellipse cx="848" cy="138" rx="22" ry="17"/><ellipse cx="912" cy="196" rx="30" ry="20"/><circle cx="922" cy="122" r="10"/></g>
-<g fill="#f4efe0"><circle cx="90" cy="60" r="1.6"/><circle cx="260" cy="34" r="1.2"/><circle cx="560" cy="26" r="1.3"/><circle cx="1090" cy="50" r="1.8"/><circle cx="1150" cy="130" r="1.2"/></g>
+<g fill="#f4efe0"><circle cx="260" cy="34" r="1.2"/><circle cx="1090" cy="50" r="1.8"/><circle cx="1150" cy="130" r="1.2"/></g>
 <path d="M0 300Q120 210 250 270T520 250T780 275T1010 235T1200 280V430H0Z" fill="#1a5558"/>
 <path d="M745 330V205Q745 95 880 95T1015 205V330H968V212Q968 142 880 142T792 212V330Z" fill="#0d3540"/>
 <path d="M745 330V205Q745 95 880 95V108Q760 108 760 208V330Z" fill="#2e6a6c"/><path d="M858 86H902L894 146H866Z" fill="#164450"/><path d="M730 322H806V338H730ZM954 322H1030V338H954Z" fill="#164450"/>
@@ -47,7 +50,7 @@ nav button:focus-visible{outline:0;text-decoration:underline;text-underline-offs
 <g fill="#072129"><path d="M1108 430Q1126 260 1088 150L1112 158Q1122 100 1106 40L1134 100Q1150 60 1180 30Q1158 120 1160 190Q1158 320 1190 430Z"/><path d="M1010 60Q1050 0 1120 12T1200 0V150Q1160 128 1130 142T1070 118T1010 60Z"/><path d="M0 430V360Q40 330 70 372Q100 340 130 380Q180 360 200 430Z"/></g>
 <path d="M0 395Q300 365 600 388T1200 378V430H0Z" fill="#04121d"/>
 </svg>
-<div class="in"><div class="lg" id="lg" role="group" aria-label="Idioma / Language"><button data-l="pt" lang="pt-BR" aria-label="Português">PT</button><button data-l="en" lang="en" aria-label="English">EN</button></div><h1>Playbook Vival</h1><p data-t>Rounds 23 a 30. Até o 26 você controla o campo; do 27 em diante, o foco é secar a mana do inimigo.</p><nav id="nav" aria-label="Escolher round"></nav></div>
+<div class="in"><div class="tb" id="tb"><button data-v="r" data-t>Rounds</button><button data-v="b" data-t>Bestiário</button></div><div class="lg" id="lg" role="group" aria-label="Idioma / Language"><button data-l="pt" lang="pt-BR" aria-label="Português">PT</button><button data-l="en" lang="en" aria-label="English">EN</button></div><h1>Playbook Vival</h1><p data-t>Rounds 23 a 30. Até o 26 você controla o campo; do 27 em diante, o foco é secar a mana do inimigo.</p><p class="bp" data-t>Quem são os inimigos do Vival, em que rounds aparecem e como lidar com cada um.</p><nav id="nav" aria-label="Escolher round"></nav></div>
 </header>
 
 <style>
@@ -69,6 +72,20 @@ h3{font-size:25px;margin-bottom:12px}
 .og{margin-top:22px;font-size:15px;color:var(--soft)}.og q{display:block;white-space:pre-line;font:20px/1.25 VT323,monospace;color:var(--ink);quotes:none;margin-top:4px;overflow-wrap:anywhere}
 @media(max-width:680px){.go{grid-template-columns:minmax(0,1fr)}.foe svg{width:92px;height:92px}}
 </style>
+<style>
+#best{background:linear-gradient(var(--deep),var(--night));border-top:3px solid var(--gold);padding-block:clamp(26px,4vw,46px) clamp(48px,7vw,84px);min-height:60vh}
+#q{font:inherit;color:var(--ink);background:#ffffff0f;border:1px solid var(--gold);border-radius:8px;height:46px;padding:0 14px;width:min(100%,320px)}#q::placeholder{color:var(--soft)}
+#bg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:18px;margin-top:22px}
+#bg article{display:grid;grid-template-columns:112px minmax(0,1fr);gap:4px 18px;align-content:start;background:#ffffff0c;border:1px solid var(--line);border-radius:16px;padding:16px}
+#bg svg{width:112px;height:112px;border-radius:14px}#bg h3{margin:4px 0 2px;font-size:29px}#bg .ak{color:var(--soft);font-size:15px;line-height:1.4}
+#bg dl{grid-column:1/-1;margin:10px 0 0;display:grid;gap:12px}#bg dt{color:var(--gold);font-weight:800;font-size:15px}#bg dd{margin:2px 0 0;line-height:1.45}
+.hn{color:var(--soft);margin-top:12px}
+.st{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;border-block:1px solid var(--line);padding-block:12px}#bg .st dt{color:var(--soft);font-weight:400;font-size:14px}#bg .st dd{font:26px/1 VT323,monospace;margin-top:3px}
+.no{margin:4px 0 8px}.no b{color:var(--ctl)}.br{display:grid;grid-template-columns:84px minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:15px;line-height:1.75}.br i{height:9px;border-radius:5px;background:#ffffff14;overflow:hidden}.br u{display:block;height:100%;border-radius:5px;background:var(--gold)}.br u.lo{background:var(--ctl)}.br u.hi{background:var(--pet)}.br b{font:21px/1 VT323,monospace;text-align:right}
+@media(max-width:560px){[data-view=b] header>svg{opacity:.4}}
+.rs{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px!important}.rs button{border:1px solid var(--line);border-radius:8px;padding:0 12px;display:flex;align-items:center;gap:8px;font-size:15px}.rs button:hover{border-color:var(--gold)}.rs b{font:27px/1 VT323,monospace;color:var(--gold)}
+</style>
+<main id="best"><div class="in"><div class="top"><h2 data-t>Bestiário</h2><input id="q" type="search" autocomplete="off"></div><p class="hn" data-t>Quanto menor a barra, menos o inimigo resiste. Números lidos com Keen Eye.</p><div id="bg"></div></div></main>
 <main id="fight"><div class="in"><div class="top"><h2 id="rt"></h2><div class="mv"><button id="pv" data-t>Anterior</button><button id="nx" data-t>Próximo</button><button id="cl" data-t>Desmarcar</button></div></div>
 <div class="go"><section><h3 data-t>Inimigos</h3><div class="foe" id="foe"></div><div class="og"><span data-t>No seu setup</span><q id="og" lang="en"></q></div></section><section id="plan"></section></div></div></main>
 
@@ -123,16 +140,16 @@ const E={
  "Hypno lock: mantenha os inimigos travados": "Hypno lock: keep the enemies locked",
  "Todos os cents morreram": "All cents are dead",
  "Troque o Hypnotize por Chaos": "Swap Hypnotize for Chaos",
- "cents homens": "male cents",
+ "ments (cents homens)": "ments (male cents)",
  "cents": "cents",
- "humans mulheres": "female humans",
- "human mulher": "female human",
+ "fumans (humans mulheres)": "fumans (female humans)",
+ "fuman (human mulher)": "fuman (female human)",
  "humans": "humans",
  "regu": "regu",
  "regus": "regus",
- "elfs (cents do MW2)": "elfs (MW2 cents)",
- "borgs do MW2": "MW2 borgs",
- "elfs": "elfs",
+ "melfs (cents do MW2)": "melfs (MW2 cents)",
+ "dorgs (borgs do MW2)": "dorgs (MW2 borgs)",
+ "melfs (elfs)": "melfs (elfs)",
  "felfs (elfas)": "felfs (female elves)",
  "Por 1 turno, na abertura": "For 1 turn, as the opener",
  "Na abertura": "As the opener",
@@ -144,7 +161,7 @@ const E={
  "Turno 4": "Turn 4",
  "Fechamento": "Finish",
  "O que fazer": "What to do",
- "Alvo: elf do meio-topo (top mid)": "Target: top mid elf",
+ "Alvo: felf do meio (mid)": "Target: mid felf",
  "Quem usa: human": "Cast by: human",
  "Alvo: felf do topo (top)": "Target: top felf",
  "Alvo: felf de baixo (bottom)": "Target: bottom felf",
@@ -162,14 +179,37 @@ const E={
  "Frailty IV": "Frailty IV",
  "Protect IV": "Protect IV",
  "Pet super lento e pots": "Super slow pet and pots",
- "Faz o alvo dormir. É a base de todos os rounds, menos o 27. IV nos rounds 28 e 29; nos outros, o nível não foi informado.": "Puts the target to sleep. The base of every round except 27. IV in rounds 28 and 29; the level isn’t given for the others.",
+ "Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.": "Puts the target to sleep. The base of every round. IV in rounds 28 and 29; the level isn’t given for the others.",
  "Entra nos rounds 23, 24 e 25, só depois que os cents morrem.": "Used in rounds 23, 24 and 25, only after the cents die.",
  "II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.": "II in rounds 27 and 29. IV in rounds 25 and 30; in 30, two in the same turn.",
  "Tira HP e mana. Rounds 28, 29 e 30.": "Takes HP and mana. Rounds 28, 29 and 30.",
  "Tira mana. Rounds 27, 28, 29 e 30.": "Takes mana. Rounds 27, 28, 29 and 30.",
  "Abre os rounds 28 e 29. No 29, o nível não foi informado.": "Opens rounds 28 and 29. The level isn’t given for 29.",
  "No turno 1 do round 30, o pet usa a pot no cent.": "In turn 1 of round 30, the pet uses the pot on the cent.",
- "Escolher round": "Choose a round"
+ "HP": "HP",
+ "Mana": "Mana",
+ "Ataque": "Attack",
+ "Defesa": "Defense",
+ "Velocidade": "Speed",
+ "Resistências": "Resistances",
+ "Sem resistência": "No resistance",
+ "Ficha ainda não registrada.": "Stats not recorded yet.",
+ "Quanto menor a barra, menos o inimigo resiste. Números lidos com Keen Eye.": "The shorter the bar, the less the enemy resists. Numbers read with Keen Eye.",
+ "Escolher round": "Choose a round",
+ "Rounds": "Rounds",
+ "Bestiário": "Bestiary",
+ "Quem são os inimigos do Vival, em que rounds aparecem e como lidar com cada um.": "Who the Vival enemies are, which rounds they show up in and how to handle each one.",
+ "Buscar por nome ou round": "Search by name or round",
+ "Também chamado de": "Also called",
+ "Aparece em": "Shows up in",
+ "Como lidar": "How to handle it",
+ "Skills": "Skills",
+ "Nenhum inimigo encontrado. Tente outro nome ou número de round.": "No enemy found. Try another name or round number.",
+ "Espere todos morrerem antes de trocar o Hypnotize por Chaos, nos rounds 23, 24 e 25.": "Wait until they are all dead before you swap Hypnotize for Chaos, in rounds 23, 24 and 25.",
+ "No round 26, só hypno lock. No 27, Stun II, Frailty IV e hypno lock.": "In round 26, hypno lock only. In 27, Stun II, Frailty IV, then hypno lock.",
+ "No round 28, Drain na do meio no turno 1, na do topo e na de baixo no turno 2, e Frailty IV na 2nd bottom no turno 3.": "In round 28, Drain the mid one in turn 1, the top and bottom ones in turn 2, then Frailty IV on the 2nd bottom one in turn 3.",
+ "Mantenha travada com Hypnotize. Nos rounds 23 a 25, troque para Chaos quando os cents morrerem.": "Keep her locked with Hypnotize. In rounds 23 to 25, switch to Chaos once the cents are dead.",
+ "Mantenha travado com Hypnotize até os cents morrerem, depois use Chaos.": "Keep it locked with Hypnotize until the cents are dead, then use Chaos."
 };
 let lang='pt';const t=x=>lang==='en'?E[x]??x:x;
 const S={HY:['Hypnotize','ctl'],CH:['Chaos','ctl'],ST:['Stun','ctl'],DR:['Drain','mana'],FR:['Frailty','mana'],PR:['Protect','def'],PT:['Pet super lento','pet']};
@@ -178,16 +218,26 @@ const lock=a('HY','','Hypno lock: mantenha os inimigos travados');
 const cents=[lock,g('Todos os cents morreram'),a('CH','','Troque o Hypnotize por Chaos')];
 const D=()=>a('DR'),dd=x=>[D(),D(),x];
 const R=[
-{r:23,f:[['cent',5,'cents homens',1],['hum',4,'humans mulheres'],['regu',1,'regu']],t:[['',cents]],o:'r23 is 1 regues, 4 fhum, 5 male cent\nhere I just hypno lock until all cents dies then chaos'},
+{r:23,f:[['cent',5,'ments (cents homens)',1],['hum',4,'fumans (humans mulheres)'],['regu',1,'regus']],t:[['',cents]],o:'r23 is 1 regues, 4 fhum, 5 male cent\nhere I just hypno lock until all cents dies then chaos'},
 {r:24,f:[['cent',3,'cents',1],['hum',4,'humans'],['regu',3,'regus']],t:[['',cents]],o:'r24 is 3 regus, 4 hum, 3 cent, i do same hyplock then swap to chaos once cents die'},
-{r:25,f:[['cent',3,'cents homens',1],['hum',1,'human mulher'],['regu',6,'regus']],t:[['',[a('ST','IV','Por 1 turno, na abertura'),...cents]]],o:'r25 is 6 regus, 3 mcent, 1 fhum. here I stun IV for 1 round, hyplock till all cent die, then chaos'},
-{r:26,f:[['elf',4,'elfs (cents do MW2)'],['hum',4,'humans mulheres'],['borg',2,'borgs do MW2']],t:[['',[a('HY','','Só hypno lock, do início ao fim')]]],o:'r26 is 2 mw2 borgs, 4 mw2 cent, 4 fhum here just hyplock'},
-{r:27,f:[['borg',4,'borgs do MW2'],['elf',6,'elfs']],t:[['',[a('ST','II','Na abertura'),a('FR','IV','Depois do Stun')]]],o:'4x Mw2 borgs e 6x Elfs\nr27 stun II then Frailty IV'},
-{r:28,f:[['elf',5,'elfs'],['felf',5,'felfs (elfas)']],t:[['Turno 1',[a('PR','IV'),a('DR','','Alvo: elf do meio-topo (top mid)'),a('HY','IV','Quem usa: human')]],['Turno 2',[a('DR','','Alvo: felf do topo (top)'),a('DR','','Alvo: felf de baixo (bottom)'),a('FR','IV','Quem usa: human')]],['Turno 3',[D(),D(),a('FR','IV','Alvo: 2ª felf de baixo para cima (2nd bottom)')]]],o:'5x Felfs 5x Elfs\n1 protect iv, drain top mid elf hum hyp iv\n2 drain top felf drain bottom felf hum frail iv\n3 2x drain + frailty iv 2nd bottom felf'},
+{r:25,f:[['cent',3,'ments (cents homens)',1],['hum',1,'fuman (human mulher)'],['regu',6,'regus']],t:[['',[a('ST','IV','Por 1 turno, na abertura'),...cents]]],o:'r25 is 6 regus, 3 mcent, 1 fhum. here I stun IV for 1 round, hyplock till all cent die, then chaos'},
+{r:26,f:[['elf',4,'melfs (cents do MW2)'],['hum',4,'fumans (humans mulheres)'],['borg',2,'dorgs (borgs do MW2)']],t:[['',[a('HY','','Só hypno lock, do início ao fim')]]],o:'r26 is 2 mw2 borgs, 4 mw2 cent, 4 fhum here just hyplock'},
+{r:27,f:[['borg',4,'dorgs (borgs do MW2)'],['elf',6,'melfs (elfs)']],t:[['',[a('ST','II','Na abertura'),a('FR','IV','Depois do Stun'),lock]]],o:'4x Mw2 borgs e 6x Elfs\nr27 stun II, frailty, then hyp lock'},
+{r:28,f:[['elf',5,'melfs (elfs)'],['felf',5,'felfs (elfas)']],t:[['Turno 1',[a('PR','IV'),a('DR','','Alvo: felf do meio (mid)'),a('HY','IV','Quem usa: human')]],['Turno 2',[a('DR','','Alvo: felf do topo (top)'),a('DR','','Alvo: felf de baixo (bottom)'),a('FR','IV','Quem usa: human')]],['Turno 3',[D(),D(),a('FR','IV','Alvo: 2ª felf de baixo para cima (2nd bottom)')]]],o:'5x Felfs 5x Elfs\n1 protect iv, drain mid felf hum hyp iv\n2 drain top felf drain bottom felf hum frail iv\n3 2x drain + frailty iv 2nd bottom felf'},
 {r:29,f:[],t:[['Turno 1',[a('PR'),D(),a('ST','II')]],['Turno 2',dd(a('FR','IV'))],['Turno 3',dd(a('FR','IV'))],['Turno 4',dd(a('HY','IV'))]],o:'r29 protect, drain, stun II\ndrain drain frailty iv\ndrain drain frailty iv\ndrain drain hyp iv'},
 {r:30,f:[],t:[['Turno 1',[D(),a('ST','IV'),a('ST','IV'),a('PT','','Usa a pot no cent')]],['Turno 2',[a('FR','IV')]],['Turno 3',[a('FR','IV')]],['Fechamento',[g('Todos ficaram sem mana'),a('HY','','Trave com Hypnotize')]]],o:'r30 1 - drain 2x stun iv, super slow pet to pot cent\n2 - frailty iv\n3 - frailty iv\nx - hyp when everone is out of mana'}];
 // Ícones originais desenhados para este playbook.
 const P={
+morg:`<defs><radialGradient id="gmorg" cx=".62" cy=".3" r=".9"><stop stop-color="#b0683f"/><stop offset="1" stop-color="#2c1a22"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#gmorg)"/><path d="M14 120L20 86Q60 66 100 86L106 120Z" fill="#8a4a30"/><path d="M14 120L20 86Q38 76 58 76Q42 96 46 120Z" fill="#5f2f22"/>
+<path d="M44 82L60 92L76 82L82 120H38Z" fill="#3d4550"/><path d="M60 92L76 82L82 120H60Z" fill="#5b6673"/><circle cx="60" cy="106" r="7.500" fill="#1b2027"/><circle cx="60" cy="106" r="4.500" fill="#ff7b3d"/><circle cx="61.500" cy="104.500" r="1.600" fill="#ffe0b0"/>
+<path d="M2 106Q0 72 28 66Q46 70 46 90L36 108Q20 98 8 114Z" fill="#59636f"/><path d="M2 106Q0 72 28 66Q42 69 45 82Q18 78 7 110Z" fill="#8d99a6"/><path d="M10 78L4 60L20 69ZM24 67L24 50L36 68Z" fill="#c9d1d8"/>
+<path d="M118 106Q120 72 92 66Q74 70 74 90L84 108Q100 98 112 114Z" fill="#7d8894"/><path d="M118 106Q120 72 92 66Q78 69 75 82Q102 78 113 110Z" fill="#c3ccd4"/><path d="M110 78L116 60L100 69ZM96 67L96 50L84 68Z" fill="#eef2f5"/>
+<path d="M34 40Q34 14 60 13T86 40L84 60Q78 76 60 78Q42 76 36 60Z" fill="#c9764c"/><path d="M34 40Q34 14 60 13Q44 26 46 48T54 77Q41 74 36 60Z" fill="#8f4b32"/>
+<path d="M36 54L46 58L60 60L74 58L84 54L83 66Q78 82 60 84Q42 82 37 66Z" fill="#6c7783"/><path d="M60 60L74 58L84 54L83 66Q78 82 60 84Z" fill="#9aa6b2"/><path d="M46 66h5v11h-5ZM54 67h5v12h-5ZM62 67h5v12h-5ZM70 66h5v11h-5Z" fill="#20262d"/>
+<path d="M40 39L57 44L56 50Q46 51 41 46Z" fill="#2a1512"/><path d="M80 39L63 44L64 50Q74 51 79 46Z" fill="#2a1512"/><circle cx="50" cy="46.500" r="2.600" fill="#ffd27a"/>
+<circle cx="72" cy="44" r="10" fill="#59636f"/><circle cx="72" cy="44" r="7" fill="#1b2027"/><circle cx="72" cy="44" r="4.500" fill="#ff7b3d"/><circle cx="73.500" cy="42.500" r="1.500" fill="#ffe9c4"/>
+<path d="M38 37L58 42L57 45L38 42Z" fill="#5f2f22"/><path d="M57 49L60 45L63 49L63 56H57Z" fill="#a85d3c"/>
+<path d="M52 14Q60 0 68 14L66 34L60 40L54 34Z" fill="#8d99a6"/><path d="M52 14Q56 6 60 6V40L54 34Z" fill="#59636f"/><circle cx="60" cy="18" r="1.800" fill="#eef2f5"/><circle cx="60" cy="27" r="1.800" fill="#eef2f5"/>`,
 cent:`<defs><radialGradient id="gcent" cx=".62" cy=".3" r=".9"><stop stop-color="#40758a"/><stop offset="1" stop-color="#10293c"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#gcent)"/><ellipse cx="58" cy="112" rx="46" ry="4" fill="#000" opacity=".3"/>
 <path d="M27 60Q7 58 9 84Q12 96 5 106Q24 100 22 82Q22 73 31 70Z" fill="#3a2219"/>
 <g fill="#6b3a1f"><path d="M36 74Q34 88 45 93L43 103L45 109H52L50 101L54 90L56 78Z"/><path d="M78 68L98 76Q104 80 103 86L101 95L95 94L96 86L78 84Z"/></g>
@@ -255,7 +305,20 @@ elf:`<defs><radialGradient id="gelf" cx=".62" cy=".3" r=".9"><stop stop-color="#
 <path d="M56 28h7v8q-4 3-7 0Z" fill="#c4906c"/><g transform="translate(-22 1)"><path d="M99 6Q108 16 107 28Q117 38 107 49Q108 62 97 73Q103 58 102 49Q109 38 102 29Q104 18 99 6Z" fill="#f2cf73"/><path d="M99 7L74 39L97 72" fill="none" stroke="#fbf5dd" stroke-width="1"/><path d="M70 38.2H113L110 35.5L119 39L110 42.5L113 39.8H70Z" fill="#fbf5dd"/><path d="M86 35L108 36V42L86 43Z" fill="#f0c6a0"/><path d="M96 35h8v9h-8Z" fill="#1b626b"/><path d="M75 36L64 38L54 41Q53 45 57 46L77 42Z" fill="#f0c6a0"/><path d="M54 41Q53 45 57 46L66 45V38Z" fill="#1b626b"/></g>
 <path d="M53 17Q60 12 67 17L68 22L70 25L67.500 26L66 31Q61 34 56 30Q52 25 53 17Z" fill="#f0c6a0"/><path d="M63 22.500l4-.8v2.200Z" fill="#14231d"/>
 <path d="M48 34Q44 12 59 7Q69 9 69 18Q62 13 58 19L56 31Q54 36 48 34Z" fill="#2f7a4d"/><path d="M59 7Q69 9 69 18Q62 13 58 19Q57 12 59 7Z" fill="#49a066"/><path d="M57 23L46 15L54 29Z" fill="#f0c6a0"/>`};
-const spr=t=>`<svg viewBox="0 0 120 120" aria-hidden="true">${P[t]}</svg>`;
+// BESTIÁRIO: para incluir um inimigo, adicione o ícone em P e uma linha aqui.
+// k = ícone, n = nome, a = apelidos, s = skills, d = como lidar. Os rounds vêm de R.
+// v = [HP, mana, ataque, defesa, velocidade]; z = resistências na ordem de Z.
+const Z=['Fire','Ice','Evil','Flash','Melee','Frailty','Poison','Chaos','Hypnotize','Stun','Death','Drain'];
+const B=[
+{k:'regu',n:'Regus',a:'regu, regues',v:[1787500,30000,330000,0,1980],z:[0,0,0,0,78,0,56,97,83,0,225,100],d:'Mantenha travado com Hypnotize até os cents morrerem, depois use Chaos.'},
+{k:'borg',n:'Dorg',a:'MW2 borg',v:[1567500,250000,110000,0,1210],z:[0,0,0,0,82,97,97,225,97,83,225,100],d:'No round 26, só hypno lock. No 27, Stun II, Frailty IV e hypno lock.'},
+{k:'elf',n:'Melf',a:'elf, male elf, MW2 cent',v:[1127500,350000,109973,23,1100],z:[0,0,0,0,0,102,97,111,97,83,225,42],d:'No round 26, só hypno lock. No 27, Stun II, Frailty IV e hypno lock.'},
+{k:'felf',n:'Felf',a:'female elf',v:[2667500,650000,55000,47,990],z:[0,0,0,0,0,97,97,121,225,83,225,8],d:'No round 28, Drain na do meio no turno 1, na do topo e na de baixo no turno 2, e Frailty IV na 2nd bottom no turno 3.'},
+{k:'morg',n:'Morg',a:'borg, male borg',v:[675000,150000,108000,0,5400],z:[0,0,0,0,78,0,56,83,71,0,115,100]},
+{k:'cent',n:'Ment',a:'male cent, cent, mcent',s:'Heal, Purge, Multi Shot',d:'Espere todos morrerem antes de trocar o Hypnotize por Chaos, nos rounds 23, 24 e 25.'},
+{k:'hum',n:'Fuman',a:'female human, hum, fhum, humie',d:'Mantenha travada com Hypnotize. Nos rounds 23 a 25, troque para Chaos quando os cents morrerem.'}];
+// Cada desenho recebe ids próprios: um id repetido numa aba escondida apaga o fundo.
+let sid=0;const spr=k=>{sid++;return `<svg viewBox="0 0 120 120" aria-hidden="true">${P[k].replaceAll('g'+k+'"','g'+k+sid+'"').replaceAll('#g'+k+')','#g'+k+sid+')')}</svg>`};
 const sg=s=>`<i class="sg ${S[s][1]}" style="font-style:normal" aria-hidden="true">${s}</i>`;
 const nm=x=>t(S[x.s][0])+(x.l?' '+x.l:'');
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
@@ -269,29 +332,45 @@ function show(i){
  $('foe').innerHTML=x.f.length?x.f.map(([p,n,l,k])=>`<div>${spr(p)}<span><b>${n?`<i>${n}</i> `:''}${t(l)}</b>${k?`<span class="k">${t('Precisam morrer antes do Chaos')}</span>`:''}${n?'':`<span class="none">${t('Quantidade não informada no setup')}</span>`}</span></div>`).join(''):`<p class="none">${t('O setup não informa a composição deste round.')}</p>`;
  $('plan').innerHTML=x.t.map(([h,s],ti)=>`<div class="turn"><h3>${t(h||'O que fazer')}</h3>${s.map((y,k)=>y.g?`<div class="gate">${t(y.g)}</div>`:`<button class="act" data-k="${x.r}-${ti}-${k}" aria-pressed="${done.has(x.r+'-'+ti+'-'+k)}">${sg(y.s)}<span class="tx"><strong>${nm(y)}</strong>${y.n?`<small>${t(y.n)}</small>`:''}</span><span class="ck"></span></button>`).join('')}</div>`).join('');
 }
-const go=i=>{if(i<0||i>7)return;if(location.hash!=='#r'+R[i].r)location.hash='r'+R[i].r;show(i)};
+const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function res(z){
+ const L=z.map((v,i)=>[Z[i],v]).sort((a,b)=>a[1]-b[1]),no=L.filter(x=>!x[1]),mx=Math.max(225,...z);
+ return `<div><dt>${t('Resistências')}</dt><dd>${no.length?`<p class="no">${t('Sem resistência')}: <b>${no.map(x=>x[0]).join(', ')}</b></p>`:''}${L.filter(x=>x[1]).map(([n,v])=>`<div class="br"><span>${n}</span><i><u style="width:${v/mx*100}%" class="${v>=200?'hi':v<=60?'lo':''}"></u></i><b>${v}</b></div>`).join('')}</dd></div>`;
+}
+function beasts(){
+ const q=norm($('q').value.trim()).replace(/^(round|r)\s*(?=\d)/,'');
+ const L=B.map(b=>({...b,w:R.flatMap((x,i)=>x.f.filter(y=>y[0]===b.k).map(y=>[i,x.r,y[1]]))})).filter(b=>!q||(/^\d+$/.test(q)?b.w.some(w=>w[1]==q):norm([b.n,b.a,b.s||''].join(' ')).includes(q)));
+ $('bg').innerHTML=L.map(b=>`<article>${spr(b.k)}<div><h3>${b.n}</h3><div class="ak">${t('Também chamado de')}: ${b.a}</div></div><dl>${b.w.length?`<div><dt>${t('Aparece em')}</dt><dd class="rs">${b.w.map(w=>`<button data-i="${w[0]}" aria-label="Round ${w[1]}: ${w[2]}"><b>${w[1]}</b>×${w[2]}</button>`).join('')}</dd></div>`:''}${b.v?`<div class="st">${['HP','Mana','Ataque','Defesa','Velocidade'].map((x,i)=>`<div><dt>${t(x)}</dt><dd>${b.v[i].toLocaleString(lang==='en'?'en-US':'pt-BR')}</dd></div>`).join('')}</div>${res(b.z)}`:`<div class="ak">${t('Ficha ainda não registrada.')}</div>`}${b.s?`<div><dt>${t('Skills')}</dt><dd>${b.s}</dd></div>`:''}${b.d?`<div><dt>${t('Como lidar')}</dt><dd>${t(b.d)}</dd></div>`:''}</dl></article>`).join('')||`<p>${t('Nenhum inimigo encontrado. Tente outro nome ou número de round.')}</p>`;
+}
+function view(v){document.body.dataset.view=v;document.querySelectorAll('#tb button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v))}
+$('tb').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v==='b'){location.hash='bestiario';view('b')}else go(cur)};
+$('q').oninput=beasts;
+$('bg').onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);scrollTo(0,0)}};
+const go=i=>{if(i<0||i>7)return;view('r');if(location.hash!=='#r'+R[i].r)location.hash='r'+R[i].r;show(i)};
 $('cl').onclick=()=>{[...done].filter(k=>k.startsWith(R[cur].r+'-')).forEach(k=>done.delete(k));put('vival-done',[...done]);show(cur)};
 $('nav').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)};
 $('pv').onclick=()=>go(cur-1);$('nx').onclick=()=>go(cur+1);
-addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
+addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.target.id==='q'||document.body.dataset.view==='b')return;if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
 $('plan').onclick=e=>{const b=e.target.closest('.act');if(!b)return;const k=b.dataset.k;done.has(k)?done.delete(k):done.add(k);b.setAttribute('aria-pressed',done.has(k));put('vival-done',[...done])};
 const draw=()=>{
 $('rows').innerHTML=R.map((x,i)=>`<div class="row"><button data-i="${i}" aria-label="Round ${x.r}">${x.r}</button><div class="seq">${x.t.map(([h,s])=>`<div>${h?`<em>${t(h)}</em>`:''}${s.map(y=>y.g?`<em>${t(y.g)}:</em>`:`<span>${sg(y.s)}${nm(y)}${/\((.*mid|top|.*bottom)\)/.test(y.n)?' ('+y.n.match(/\((.*)\)/)[1]+')':''}</span>`).join('')}</div>`).join('')}</div></div>`).join('');
-$('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds, menos o 27. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 27, 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No turno 1 do round 30, o pet usa a pot no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${t(h)}</b><p>${t(p)}</p></span></div>`).join('');
+$('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 27, 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No turno 1 do round 30, o pet usa a pot no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${t(h)}</b><p>${t(p)}</p></span></div>`).join('');
 };
 $('rows').onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);$('fight').scrollIntoView()}};
 $('cp').onclick=async()=>{const out='PLAYBOOK VIVAL\n'+R.map(x=>`\nR${x.r}\n`+x.t.map(([h,s])=>(h?t(h)+': ':'')+s.map(y=>y.g?`[${t(y.g)}]`:nm(y)+(y.n?` (${t(y.n)})`:'')).join(' > ')).join('\n')).join('\n');
  try{await navigator.clipboard.writeText(out);$('cp').textContent=t('Copiado')}catch{$('cp').textContent=t('Não deu para copiar')}setTimeout(()=>$('cp').textContent=t('Copiar para o time'),2000)};
 const from=()=>R.findIndex(x=>'#r'+x.r===location.hash);
-addEventListener('hashchange',()=>{const i=from();if(i>=0&&i!==cur)show(i)});
+addEventListener('hashchange',()=>{if(location.hash==='#bestiario')return view('b');const i=from();if(i>=0||!location.hash)view('r');if(i>=0&&i!==cur)show(i)});
 const fixed=[...document.querySelectorAll('[data-t]')].map(e=>[e,e.innerHTML]);
 function setLang(l){
  lang=l==='en'?'en':'pt';put('vival-lang',lang);document.documentElement.lang=lang==='en'?'en':'pt-BR';
  fixed.forEach(([e,x])=>e.innerHTML=t(x));$('nav').setAttribute('aria-label',t('Escolher round'));
  document.querySelectorAll('#lg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
- draw();show(cur);
+ $('q').placeholder=t('Buscar por nome ou round');$('q').setAttribute('aria-label',t('Buscar por nome ou round'));
+ draw();show(cur);beasts();
 }
 $('lg').onclick=e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)};
-const h=from(),sv=get('vival-r',0);cur=h>=0?h:R[sv]?sv:0;setLang(get('vival-lang','pt'));
+const h=from(),sv=get('vival-r',0);cur=h>=0?h:R[sv]?sv:0;setLang(get('vival-lang','pt'));view(location.hash==='#bestiario'?'b':'r');
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({q:$('q').value}));hot?.ready?.(d=>{if(d?.q){$('q').value=d.q;beasts()}});
 }
 </script></body></html>
