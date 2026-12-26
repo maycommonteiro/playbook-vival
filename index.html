@@ -39,7 +39,7 @@ nav button:focus-visible{outline:0;text-decoration:underline;text-underline-offs
 <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#04121d"/><stop offset="1" stop-color="#1d6464"/></linearGradient><linearGradient id="mo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbeec7"/><stop offset="1" stop-color="#d9ae62"/></linearGradient></defs>
 <rect width="1200" height="430" fill="url(#sk)"/>
 <circle cx="880" cy="165" r="150" fill="#e9c988" opacity=".1"/><circle cx="880" cy="165" r="104" fill="url(#mo)"/><g fill="#c89d56" opacity=".45"><ellipse cx="848" cy="138" rx="22" ry="17"/><ellipse cx="912" cy="196" rx="30" ry="20"/><circle cx="922" cy="122" r="10"/></g>
-<g fill="#f4efe0"><circle cx="90" cy="60" r="1.6"/><circle cx="260" cy="34" r="1.2"/><circle cx="560" cy="26" r="1.3"/><circle cx="700" cy="110" r="1.5"/><circle cx="1090" cy="50" r="1.8"/><circle cx="1150" cy="130" r="1.2"/></g>
+<g fill="#f4efe0"><circle cx="90" cy="60" r="1.6"/><circle cx="260" cy="34" r="1.2"/><circle cx="560" cy="26" r="1.3"/><circle cx="1090" cy="50" r="1.8"/><circle cx="1150" cy="130" r="1.2"/></g>
 <path d="M0 300Q120 210 250 270T520 250T780 275T1010 235T1200 280V430H0Z" fill="#1a5558"/>
 <path d="M745 330V205Q745 95 880 95T1015 205V330H968V212Q968 142 880 142T792 212V330Z" fill="#0d3540"/>
 <path d="M745 330V205Q745 95 880 95V108Q760 108 760 208V330Z" fill="#2e6a6c"/><path d="M858 86H902L894 146H866Z" fill="#164450"/><path d="M730 322H806V338H730ZM954 322H1030V338H954Z" fill="#164450"/>
@@ -57,8 +57,8 @@ nav button:focus-visible{outline:0;text-decoration:underline;text-underline-offs
 .mv button:hover{background:#dcb67322}.mv button:disabled{opacity:.35;cursor:default}
 .go{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(24px,4vw,52px);margin-top:26px}
 h3{font-size:25px;margin-bottom:12px}
-.foe{display:grid;gap:14px}.foe>div{border-bottom:1px solid var(--line);padding-bottom:12px}
-.foe svg{width:38px;height:46px;margin-right:2px}.foe b{display:block;font-size:17px}.foe .k{color:var(--gold)}
+.foe{display:grid;gap:14px}.foe>div{display:flex;gap:16px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}
+.foe svg{flex:none;width:104px;height:104px;border-radius:14px}.foe b{display:flex;align-items:baseline;gap:9px;font-size:18px;line-height:1.2}.foe i{flex:none;font:normal 46px/1 VT323,monospace;color:var(--gold)}.foe span span{display:block;font-size:15px;line-height:1.4;margin-top:4px}.foe .k{color:var(--gold)}
 .none{color:var(--soft)}
 .turn+.turn{margin-top:20px}.turn>h3{color:var(--gold)}
 .act{display:flex;gap:14px;align-items:center;width:100%;text-align:left;padding:11px 14px;background:#ffffff0c;border:1px solid var(--line);border-radius:10px;margin-top:8px}
@@ -67,7 +67,7 @@ h3{font-size:25px;margin-bottom:12px}
 .act[aria-pressed=true]{opacity:.55}.act[aria-pressed=true] .ck{border-color:var(--ctl);background:var(--ctl) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-9' fill='none' stroke='%2304121d' stroke-width='3'/%3E%3C/svg%3E")}
 .gate{display:flex;align-items:center;gap:12px;margin:12px 0 4px;color:var(--gold);font-weight:800}.gate::before,.gate::after{content:"";flex:1;height:1px;background:var(--gold);opacity:.5}
 .og{margin-top:22px;font-size:15px;color:var(--soft)}.og q{display:block;white-space:pre-line;font:20px/1.25 VT323,monospace;color:var(--ink);quotes:none;margin-top:4px;overflow-wrap:anywhere}
-@media(max-width:680px){.go{grid-template-columns:minmax(0,1fr)}.foe svg{width:32px;height:39px}}
+@media(max-width:680px){.go{grid-template-columns:minmax(0,1fr)}.foe svg{width:92px;height:92px}}
 </style>
 <main id="fight"><div class="in"><div class="top"><h2 id="rt"></h2><div class="mv"><button id="pv" data-t>Anterior</button><button id="nx" data-t>Próximo</button><button id="cl" data-t>Desmarcar</button></div></div>
 <div class="go"><section><h3 data-t>Inimigos</h3><div class="foe" id="foe"></div><div class="og"><span data-t>No seu setup</span><q id="og" lang="en"></q></div></section><section id="plan"></section></div></div></main>
@@ -92,11 +92,10 @@ h3{font-size:25px;margin-bottom:12px}
 </style>
 <section id="prep"><div class="in"><h2 data-t>O que levar para a luta</h2><div class="gl" id="gl"></div></div></section>
 <section id="conf"><div class="in"><h2 data-t>Confirme antes de entrar</h2><ul>
-<li data-t><b>Composição:</b> o setup não lista os inimigos dos rounds 27, 29 e 30. No 28, só cita os felfs que são alvo.</li>
+<li data-t><b>Composição:</b> o setup não lista os inimigos dos rounds 29 e 30.</li>
 <li data-t><b>Três ações por turno:</b> nos rounds 28 a 30, li cada linha como as ações do time no mesmo turno, e “hum” no round 28 como o human do seu time.</li>
 <li data-t><b>Round 28, turno 3:</b> “2nd bottom felf” pode ser o alvo só do Frailty IV ou também dos dois Drain. Aqui está só no Frailty.</li>
 <li data-t><b>Round 30:</b> os turnos 2 e 3 citam apenas Frailty IV. As outras ações do time não foram informadas. Li “everyone” como todos os inimigos sem mana.</li>
-<li data-t><b>Regu:</b> mantive a abreviação porque não encontrei o nome completo desse inimigo.</li>
 </ul></div></section>
 
 <script>
@@ -116,11 +115,10 @@ const E={
  "Não deu para copiar": "Couldn’t copy",
  "O que levar para a luta": "What to bring to the fight",
  "Confirme antes de entrar": "Check before you go in",
- "<b>Composição:</b> o setup não lista os inimigos dos rounds 27, 29 e 30. No 28, só cita os felfs que são alvo.": "<b>Enemy lineup:</b> the setup doesn’t list the enemies for rounds 27, 29 and 30. For 28, it only names the felfs being targeted.",
+ "<b>Composição:</b> o setup não lista os inimigos dos rounds 29 e 30.": "<b>Enemy lineup:</b> the setup doesn’t list the enemies for rounds 29 and 30.",
  "<b>Três ações por turno:</b> nos rounds 28 a 30, li cada linha como as ações do time no mesmo turno, e “hum” no round 28 como o human do seu time.": "<b>Three actions per turn:</b> in rounds 28 to 30, each line is read as the team’s actions in the same turn, and “hum” in round 28 as the human on your team.",
  "<b>Round 28, turno 3:</b> “2nd bottom felf” pode ser o alvo só do Frailty IV ou também dos dois Drain. Aqui está só no Frailty.": "<b>Round 28, turn 3:</b> “2nd bottom felf” could be the target of Frailty IV alone or of both Drains too. Here it is only on Frailty.",
  "<b>Round 30:</b> os turnos 2 e 3 citam apenas Frailty IV. As outras ações do time não foram informadas. Li “everyone” como todos os inimigos sem mana.": "<b>Round 30:</b> turns 2 and 3 only mention Frailty IV. The team’s other actions weren’t given. “Everyone” is read as every enemy being out of mana.",
- "<b>Regu:</b> mantive a abreviação porque não encontrei o nome completo desse inimigo.": "<b>Regu:</b> the abbreviation is kept because this enemy’s full name wasn’t found.",
  "Pet super lento": "Super slow pet",
  "Hypno lock: mantenha os inimigos travados": "Hypno lock: keep the enemies locked",
  "Todos os cents morreram": "All cents are dead",
@@ -132,8 +130,9 @@ const E={
  "humans": "humans",
  "regu": "regu",
  "regus": "regus",
- "cents do MW2": "MW2 cents",
+ "elfs (cents do MW2)": "elfs (MW2 cents)",
  "borgs do MW2": "MW2 borgs",
+ "elfs": "elfs",
  "felfs (elfas)": "felfs (female elves)",
  "Por 1 turno, na abertura": "For 1 turn, as the opener",
  "Na abertura": "As the opener",
@@ -182,18 +181,81 @@ const R=[
 {r:23,f:[['cent',5,'cents homens',1],['hum',4,'humans mulheres'],['regu',1,'regu']],t:[['',cents]],o:'r23 is 1 regues, 4 fhum, 5 male cent\nhere I just hypno lock until all cents dies then chaos'},
 {r:24,f:[['cent',3,'cents',1],['hum',4,'humans'],['regu',3,'regus']],t:[['',cents]],o:'r24 is 3 regus, 4 hum, 3 cent, i do same hyplock then swap to chaos once cents die'},
 {r:25,f:[['cent',3,'cents homens',1],['hum',1,'human mulher'],['regu',6,'regus']],t:[['',[a('ST','IV','Por 1 turno, na abertura'),...cents]]],o:'r25 is 6 regus, 3 mcent, 1 fhum. here I stun IV for 1 round, hyplock till all cent die, then chaos'},
-{r:26,f:[['cent',4,'cents do MW2'],['hum',4,'humans mulheres'],['borg',2,'borgs do MW2']],t:[['',[a('HY','','Só hypno lock, do início ao fim')]]],o:'r26 is 2 mw2 borgs, 4 mw2 cent, 4 fhum here just hyplock'},
-{r:27,f:[],t:[['',[a('ST','II','Na abertura'),a('FR','IV','Depois do Stun')]]],o:'r27 stun II then Frailty IV'},
-{r:28,f:[['felf',0,'felfs (elfas)']],t:[['Turno 1',[a('PR','IV'),a('DR','','Alvo: elf do meio-topo (top mid)'),a('HY','IV','Quem usa: human')]],['Turno 2',[a('DR','','Alvo: felf do topo (top)'),a('DR','','Alvo: felf de baixo (bottom)'),a('FR','IV','Quem usa: human')]],['Turno 3',[D(),D(),a('FR','IV','Alvo: 2ª felf de baixo para cima (2nd bottom)')]]],o:'1 protect iv, drain top mid elf hum hyp iv\n2 drain top felf drain bottom felf hum frail iv\n3 2x drain + frailty iv 2nd bottom felf'},
+{r:26,f:[['elf',4,'elfs (cents do MW2)'],['hum',4,'humans mulheres'],['borg',2,'borgs do MW2']],t:[['',[a('HY','','Só hypno lock, do início ao fim')]]],o:'r26 is 2 mw2 borgs, 4 mw2 cent, 4 fhum here just hyplock'},
+{r:27,f:[['borg',4,'borgs do MW2'],['elf',6,'elfs']],t:[['',[a('ST','II','Na abertura'),a('FR','IV','Depois do Stun')]]],o:'4x Mw2 borgs e 6x Elfs\nr27 stun II then Frailty IV'},
+{r:28,f:[['elf',5,'elfs'],['felf',5,'felfs (elfas)']],t:[['Turno 1',[a('PR','IV'),a('DR','','Alvo: elf do meio-topo (top mid)'),a('HY','IV','Quem usa: human')]],['Turno 2',[a('DR','','Alvo: felf do topo (top)'),a('DR','','Alvo: felf de baixo (bottom)'),a('FR','IV','Quem usa: human')]],['Turno 3',[D(),D(),a('FR','IV','Alvo: 2ª felf de baixo para cima (2nd bottom)')]]],o:'5x Felfs 5x Elfs\n1 protect iv, drain top mid elf hum hyp iv\n2 drain top felf drain bottom felf hum frail iv\n3 2x drain + frailty iv 2nd bottom felf'},
 {r:29,f:[],t:[['Turno 1',[a('PR'),D(),a('ST','II')]],['Turno 2',dd(a('FR','IV'))],['Turno 3',dd(a('FR','IV'))],['Turno 4',dd(a('HY','IV'))]],o:'r29 protect, drain, stun II\ndrain drain frailty iv\ndrain drain frailty iv\ndrain drain hyp iv'},
 {r:30,f:[],t:[['Turno 1',[D(),a('ST','IV'),a('ST','IV'),a('PT','','Usa a pot no cent')]],['Turno 2',[a('FR','IV')]],['Turno 3',[a('FR','IV')]],['Fechamento',[g('Todos ficaram sem mana'),a('HY','','Trave com Hypnotize')]]],o:'r30 1 - drain 2x stun iv, super slow pet to pot cent\n2 - frailty iv\n3 - frailty iv\nx - hyp when everone is out of mana'}];
+// Ícones originais desenhados para este playbook.
 const P={
-cent:'<g fill="#c98d55"><ellipse cx="23" cy="32" rx="13" ry="7"/><path d="M11 34h4v13h-4zM17 36h3v11h-3zM27 36h3v11h-3zM32 33h4v14h-4zM10 29Q3 32 5 43Q8 36 13 34Z"/></g><path d="M27 31V18Q33 14 38 18V33Z" fill="#e5b68a"/><circle cx="33" cy="11" r="5.5" fill="#f0c9a0"/><path d="M27 11Q28 3 35 5Q30 8 28 16Z" fill="#6a3f20"/>',
-hum:'<path d="M8 47Q8 24 20 24T32 47Z" fill="#6f9bd6"/><path d="M20 24Q32 24 32 47H22Z" fill="#4a73ad"/><circle cx="20" cy="14" r="8" fill="#f0c9a0"/><path d="M11 17Q9 4 20 4T29 17Q25 9 20 10T11 17Z" fill="#8a4b2a"/><path d="M34 20h3v22h-3zM31 36h9v3h-9z" fill="#dfe8ea"/>',
-borg:'<path d="M3 47V29Q3 21 12 21H28Q37 21 37 29V47Z" fill="#8f5a4c"/><path d="M20 21H28Q37 21 37 29V47H20Z" fill="#6d4036"/><rect x="12" y="8" width="16" height="15" rx="5" fill="#c98f7a"/><path d="M12 12Q4 11 5 2Q9 8 15 8ZM28 12Q36 11 35 2Q31 8 25 8Z" fill="#efe4c8"/>',
-regu:'<path d="M20 3L35 12V28Q35 40 20 47Q5 40 5 28V12Z" fill="#7d8f73"/><path d="M20 3L35 12V28Q35 40 20 47Z" fill="#5a6e58"/><path d="M20 15L27 25L20 35L13 25Z" fill="#e8dfbd"/>',
-felf:'<path d="M9 47Q9 25 20 25T31 47Z" fill="#7fb58d"/><path d="M10 14L1 9L11 20ZM30 14L39 9L29 20Z" fill="#f0c9a0"/><path d="M10 34Q7 4 20 4T30 34Z" fill="#e8d28f"/><ellipse cx="20" cy="16" rx="7" ry="8.5" fill="#f6d9b8"/>'};
-const spr=t=>`<svg viewBox="0 0 40 50" aria-hidden="true">${P[t]}</svg>`;
+cent:`<defs><radialGradient id="gcent" cx=".62" cy=".3" r=".9"><stop stop-color="#40758a"/><stop offset="1" stop-color="#10293c"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#gcent)"/><ellipse cx="58" cy="112" rx="46" ry="4" fill="#000" opacity=".3"/>
+<path d="M27 60Q7 58 9 84Q12 96 5 106Q24 100 22 82Q22 73 31 70Z" fill="#3a2219"/>
+<g fill="#6b3a1f"><path d="M36 74Q34 88 45 93L43 103L45 109H52L50 101L54 90L56 78Z"/><path d="M78 68L98 76Q104 80 103 86L101 95L95 94L96 86L78 84Z"/></g>
+<g fill="#e2b552"><path d="M44 107h8l2 5H43Z"/><path d="M95 93l7 1-1 8-8-2Z"/></g>
+<path d="M22 70Q20 53 38 52Q53 58 67 53L90 56Q96 70 87 82Q72 87 56 82Q42 87 47 84Q43 92 39 95L36 104V109H28L28 101L31 91Q23 82 22 70Z" fill="#a4602f"/>
+<path d="M22 70Q23 82 31 91L28 101V109H32L33 100L37 90Q31 78 34 66Q30 58 22 70ZM56 82Q72 87 87 82Q91 77 92 71Q74 80 54 74Z" fill="#6b3a1f"/>
+<path d="M76 74L79 91L77 101V109H85L86 100L91 86L92 68Z" fill="#a4602f"/><path d="M76 74L79 91L77 101V109H80L82 92L81 76Z" fill="#6b3a1f"/>
+<g fill="#e2b552"><path d="M27 107h10l1 5H25Z"/><path d="M76 107h10l1 5H74Z"/></g><path d="M76 12Q62 18 63 36L73 33Z" fill="#331c12"/><path d="M67 60Q63 43 70 35Q80 31 90 36Q94 48 90 62Q79 67 67 60Z" fill="#b98a3c"/><path d="M67 60Q63 43 70 35L77 33Q72 48 78 64Q71 63 67 60Z" fill="#7a5524"/>
+<path d="M66 36Q74 28 80 34L76 44L65 45Z" fill="#e2b552"/><path d="M77 27h8v8q-4 4-8 0Z" fill="#b9835c"/>
+<path d="M99 6Q108 16 107 28Q117 38 107 49Q108 62 97 73Q103 58 102 49Q109 38 102 29Q104 18 99 6Z" fill="#e2b552"/><path d="M99 7L74 39L97 72" fill="none" stroke="#f7ecd0" stroke-width="1"/><path d="M70 38.2H113L110 35.5L119 39L110 42.5L113 39.8H70Z" fill="#f7ecd0"/><path d="M86 35Q93 34 97 36L108 36V42L95 43L86 43Z" fill="#e8b88c"/><path d="M97 35h7v9h-7Z" fill="#7a5524"/>
+<path d="M75 35Q68 34 64 38L54 40Q52 44 56 46L77 43L78 38L66 40L75 43Z" fill="#e8b88c"/><path d="M54 40Q52 44 56 46L64 45V39Z" fill="#7a5524"/>
+<path d="M75 16Q82 11 89 16L90 21L92 24L89.500 25.500L88 30Q83 33 78 29Q74 24 75 16Z" fill="#e8b88c"/><path d="M78 21L66 14L75 27Z" fill="#e8b88c"/><path d="M85 21.500l4-.8v2.200Z" fill="#1a1420"/><path d="M72 25Q69 11 81 8Q91 8 91 17Q85 13 80 18L78 26L75 30Z" fill="#4b2c1c"/><path d="M75 17L91 15V18L75 20.500Z" fill="#e2b552"/>`,
+hum:`<defs><radialGradient id="ghum" cx=".62" cy=".3" r=".9"><stop stop-color="#c9774f"/><stop offset="1" stop-color="#4a1d25"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#ghum)"/><path d="M12 18L20 14L52 74L45 79Z" fill="#dfe6ea"/><path d="M12 18L16 16L49 76L45 79Z" fill="#96a6b0"/><path d="M108 18L100 14L68 74L75 79Z" fill="#f6fafb"/><path d="M108 18L104 16L71 76L75 79Z" fill="#a9b8c0"/>
+<path d="M44 30Q30 52 38 84L60 70L82 84Q90 50 75 28Z" fill="#5c1f1c"/>
+<path d="M22 120Q22 92 44 86H76Q98 92 98 120Z" fill="#c58a3f"/><path d="M22 120Q22 92 44 86H56Q44 100 46 120Z" fill="#855522"/>
+<path d="M46 86L60 98L74 86L70 78H50Z" fill="#c98d6c"/><path d="M43 87L60 101L77 87L82 92L62 113H58L38 92Z" fill="#f0cb7a"/><path d="M60 101L77 87L82 92L62 113Z" fill="#d9a753"/><circle cx="60" cy="107" r="4" fill="#5ed0bd"/>
+<path d="M12 106Q12 84 32 82Q46 84 46 98Q30 96 24 112Z" fill="#9a6428"/><path d="M12 106Q12 84 32 82Q42 83 45 90Q24 86 16 108Z" fill="#e3b45f"/>
+<path d="M108 106Q108 84 88 82Q74 84 74 98Q90 96 96 112Z" fill="#c58a3f"/><path d="M108 106Q108 84 88 82Q78 83 75 90Q96 86 104 108Z" fill="#fbdd95"/>
+<path d="M51 66h18v16q-9 9-18 0Z" fill="#c98d6c"/>
+<path d="M41 42Q41 24 60 24T79 42Q80 60 70 69Q60 78 50 69Q40 60 41 42Z" fill="#f4c9a6"/><path d="M41 42Q41 30 49 26Q46 52 58 74Q53 73 50 69Q40 60 41 42Z" fill="#d9a07c"/>
+<path d="M46 47.500Q51 43.500 56 47.500L55 51Q50 53 47 50ZM64 47.500Q69 43.500 74 47.500L73 50Q70 53 65 51Z" fill="#fff"/><circle cx="51.500" cy="48.500" r="2.500" fill="#2c5a4e"/><circle cx="68.500" cy="48.500" r="2.500" fill="#2c5a4e"/><path d="M45 47Q51 42 56.500 47L56 45.500Q50 40.500 45 44.500ZM75 47Q69 42 63.500 47L64 45.500Q70 40.500 75 44.500Z" fill="#4a1a18"/>
+<path d="M59 57l3 1.500-3 .8Z" fill="#b97b5c"/><path d="M54 64Q60 62 66 64Q60 69.500 54 64Z" fill="#b5453f"/>
+<path d="M36 62Q30 18 60 15Q90 18 84 62Q81 50 76 40Q66 38 60 29Q54 40 44 42Q39 50 36 62Z" fill="#a83a2a"/><path d="M60 15Q90 18 84 62Q81 50 76 40Q66 38 60 29Q68 24 60 15Z" fill="#d15a3a"/>
+<path d="M80 54Q92 62 86 76Q94 86 84 100L79 94Q84 86 77 78Q83 68 76 60Z" fill="#c24c31"/><path d="M78 76l9-2 1 5-9 2Z" fill="#f0cb7a"/>
+<path d="M39 38Q60 24 81 38L80 42Q60 29 40 42Z" fill="#f0cb7a"/><path d="M60 25l4 6-4 6-4-6Z" fill="#5ed0bd"/>`,
+borg:`<defs><radialGradient id="gborg" cx=".62" cy=".3" r=".9"><stop stop-color="#4f8794"/><stop offset="1" stop-color="#12232e"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#gborg)"/><path d="M99 8L112 2Q118 20 108 36L99 32Z" fill="#dff3f2"/><path d="M99 8L88 4Q84 20 92 32L99 32Z" fill="#8fb4ba"/><path d="M96 4h6V120h-6Z" fill="#39464f"/><path d="M99 4h3V120h-3Z" fill="#5d6f79"/>
+<path d="M18 120L24 88Q60 74 92 88L98 120Z" fill="#aebdc5"/><path d="M18 120L24 88Q40 80 58 80L50 120Z" fill="#65767f"/>
+<path d="M40 84H76L70 110H46Z" fill="#26333c"/><path d="M58 88l9 7-9 14-9-14Z" fill="#48e0d4"/><path d="M58 88l9 7-9 3Z" fill="#c6fffa"/>
+<path d="M4 104Q4 76 28 72Q44 74 44 92L36 106Q22 98 12 112Z" fill="#7d8f99"/><path d="M4 104Q4 76 28 72Q40 73 43 84Q20 80 10 108Z" fill="#dbe6ea"/><path d="M16 90Q24 82 38 88L36 93Q24 88 17 97Z" fill="#48e0d4"/>
+<path d="M112 104Q112 76 88 72Q72 74 72 92L80 106Q94 98 104 112Z" fill="#9fb0b9"/><path d="M112 104Q112 76 88 72Q76 73 73 84Q96 80 106 108Z" fill="#f6fbfc"/><path d="M100 90Q92 82 78 88L80 93Q92 88 99 97Z" fill="#48e0d4"/>
+<path d="M46 64h24v18H46Z" fill="#26333c"/><path d="M46 69h24v3H46ZM46 76h24v3H46Z" fill="#53656f"/>
+<path d="M34 36Q36 14 58 12Q80 14 82 36L79 58L68 74H48L37 58Z" fill="#cbd8de"/><path d="M34 36Q36 14 58 12Q48 34 53 74H48L37 58Z" fill="#7f929c"/>
+<path d="M36 36L56 42H60L80 36L77 52L62 55L58 64L54 55L39 52Z" fill="#18222a"/><path d="M41 42L54 46L53 50L42 49ZM75 42L62 46L63 50L74 49Z" fill="#48e0d4"/><path d="M71 44L62 46.500V49Z" fill="#e2fffc"/>
+<path d="M54 10h8l2 30-6 6-6-6Z" fill="#eef5f7"/><path d="M54 10h4v36l-6-6Z" fill="#a9b9c1"/><path d="M47 66h22v3H47Z" fill="#53656f"/>
+<path d="M34 40L24 34L26 52L37 56ZM82 40L92 34L90 52L79 56Z" fill="#53656f"/>`,
+regu:`<defs><radialGradient id="gregu" cx=".62" cy=".3" r=".9"><stop stop-color="#dba45a"/><stop offset="1" stop-color="#4a2a2c"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#gregu)"/><ellipse cx="60" cy="111" rx="52" ry="5" fill="#000" opacity=".35"/><g opacity=".95"><path d="M40 66L26 62L22 96L27 104L32 92L36 74Z" fill="#1d3a8c"/><path d="M80 66L94 62L98 96L93 104L88 92L84 74Z" fill="#234399"/></g><g ><path d="M76 62L92 50L98 56L82 72Z" fill="#424b63"/><path d="M88 46Q100 42 106 52L114 98L110 110L102 98L96 64Q88 60 88 46Z" fill="#2b51b8"/><path d="M88 46Q100 42 106 52L114 98L110 110L107 98L101 58Q96 50 88 46Z" fill="#6390ee"/><path d="M96 64L102 98L110 110L113 101L105 95L101 72Z" fill="#ef8f33"/></g><g transform="matrix(-1 0 0 1 120 0)"><path d="M76 62L92 50L98 56L82 72Z" fill="#424b63"/><path d="M88 46Q100 42 106 52L114 98L110 110L102 98L96 64Q88 60 88 46Z" fill="#2b51b8"/><path d="M88 46Q100 42 106 52L114 98L110 110L107 98L101 58Q96 50 88 46Z" fill="#6390ee"/><path d="M96 64L102 98L110 110L113 101L105 95L101 72Z" fill="#ef8f33"/></g><path d="M34 50L22 34L29 28L42 44Z" fill="#424b63"/><path d="M86 50L98 34L91 28L78 44Z" fill="#59647f"/>
+<path d="M31 35Q12 34 10 18Q10 8 20 3Q17 13 24 17Q29 12 27 4Q40 12 38 26Z" fill="#ef8f33"/><path d="M31 35Q12 34 10 18Q10 8 20 3Q15 16 22 24Q27 30 34 31Z" fill="#b65f1e"/>
+<path d="M89 35Q108 34 110 18Q110 8 100 3Q103 13 96 17Q91 12 93 4Q80 12 82 26Z" fill="#ffad55"/><path d="M89 35Q108 34 110 18Q110 8 100 3Q105 16 98 24Q93 30 86 31Z" fill="#d97a27"/>
+<path d="M26 66Q28 38 60 34Q92 38 94 66Q88 86 60 90Q32 86 26 66Z" fill="#2b51b8"/><path d="M26 66Q28 38 60 34Q40 50 46 88Q30 82 26 66Z" fill="#1b357f"/><path d="M60 34Q92 38 94 66Q86 48 60 42Z" fill="#7ba4f6"/>
+<path d="M28 68Q60 82 92 68L88 78Q60 92 32 78Z" fill="#ef8f33"/><path d="M60 76Q78 75 92 68L88 78Q76 85 60 86Z" fill="#ffb766"/>
+<path d="M44 60Q44 46 60 45Q76 46 76 60Q72 71 60 71Q48 71 44 60Z" fill="#171d30"/><circle cx="60" cy="58" r="9" fill="#ff5a36"/><circle cx="60" cy="58" r="5" fill="#ffd27a"/><circle cx="63" cy="55" r="2" fill="#fff"/>
+<path d="M50 88L54 98L58 89ZM62 89L66 98L70 88Z" fill="#8f9bb8"/><circle cx="36" cy="58" r="2.500" fill="#ef8f33"/><circle cx="84" cy="58" r="2.500" fill="#ffb766"/>`,
+felf:`<defs><radialGradient id="gfelf" cx=".62" cy=".3" r=".9"><stop stop-color="#8b74c4"/><stop offset="1" stop-color="#291f4d"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#gfelf)"/><ellipse cx="58" cy="112" rx="46" ry="4" fill="#000" opacity=".3"/>
+<path d="M27 60Q7 58 9 84Q12 96 5 106Q24 100 22 82Q22 73 31 70Z" fill="#4e3a93"/>
+<g fill="#aab0cf"><path d="M36 74Q34 88 45 93L43 103L45 109H52L50 101L54 90L56 78Z"/><path d="M78 68L98 76Q104 80 103 86L101 95L95 94L96 86L78 84Z"/></g>
+<g fill="#d9b566"><path d="M44 107h8l2 5H43Z"/><path d="M95 93l7 1-1 8-8-2Z"/></g>
+<path d="M22 70Q20 53 38 52Q53 58 67 53L90 56Q96 70 87 82Q72 87 56 82Q42 87 47 84Q43 92 39 95L36 104V109H28L28 101L31 91Q23 82 22 70Z" fill="#eef0f7"/>
+<path d="M22 70Q23 82 31 91L28 101V109H32L33 100L37 90Q31 78 34 66Q30 58 22 70ZM56 82Q72 87 87 82Q91 77 92 71Q74 80 54 74Z" fill="#aab0cf"/>
+<path d="M76 74L79 91L77 101V109H85L86 100L91 86L92 68Z" fill="#eef0f7"/><path d="M76 74L79 91L77 101V109H80L82 92L81 76Z" fill="#aab0cf"/>
+<g fill="#d9b566"><path d="M27 107h10l1 5H25Z"/><path d="M76 107h10l1 5H74Z"/></g><path d="M78 8Q58 12 58 34Q56 50 46 56Q64 58 72 40L78 26Z" fill="#3c2b78"/><path d="M67 60Q63 43 70 35Q80 31 90 36Q94 48 90 62Q79 67 67 60Z" fill="#7d5cc0"/><path d="M67 60Q63 43 70 35L77 33Q72 48 78 64Q71 63 67 60Z" fill="#543a94"/>
+<path d="M66 54Q79 61 91 55L95 74Q88 70 84 80Q78 71 72 78Q70 68 62 71Z" fill="#9b7cdb"/><path d="M66 54Q79 61 91 55V58.500Q79 65 66 58Z" fill="#f1d58a"/><path d="M77 27h8v8q-4 4-8 0Z" fill="#d1a08c"/>
+<path d="M99 6Q108 16 107 28Q117 38 107 49Q108 62 97 73Q103 58 102 49Q109 38 102 29Q104 18 99 6Z" fill="#a9e8df"/><path d="M99 7L74 39L97 72" fill="none" stroke="#ffffff" stroke-width="1"/><path d="M70 38.2H113L110 35.5L119 39L110 42.5L113 39.8H70Z" fill="#ffffff"/><path d="M86 35Q93 34 97 36L108 36V42L95 43L86 43Z" fill="#f6d6bf"/><path d="M97 35h7v9h-7Z" fill="#543a94"/>
+<path d="M75 35Q68 34 64 38L54 40Q52 44 56 46L77 43L78 38L66 40L75 43Z" fill="#f6d6bf"/><path d="M54 40Q52 44 56 46L64 45V39Z" fill="#543a94"/>
+<path d="M75 16Q82 11 89 16L90 21L92 24L89.500 25.500L88 30Q83 33 78 29Q74 24 75 16Z" fill="#f6d6bf"/><path d="M78 21L66 14L75 27Z" fill="#f6d6bf"/><path d="M85 21.500l4-.8v2.200Z" fill="#1a1420"/><path d="M73 27Q69 11 81 7Q92 8 91 18Q85 13 81 19L78 28Q73 40 62 47Q70 36 73 27Z" fill="#5b43a6"/><path d="M75 16.500Q83 11 91 16L90.500 18Q83 14 75.500 18.500Z" fill="#f1d58a"/><circle cx="86" cy="13.500" r="2" fill="#9ff0e6"/>`,
+elf:`<defs><radialGradient id="gelf" cx=".62" cy=".3" r=".9"><stop stop-color="#5fae9d"/><stop offset="1" stop-color="#0f3a3d"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#gelf)"/><ellipse cx="60" cy="112" rx="48" ry="4" fill="#000" opacity=".3"/>
+<path d="M20 74Q4 72 6 54Q7 44 15 45Q19 49 14 53Q12 64 26 66Z" fill="#cfd3c4"/>
+<g fill="#a9b0a4"><path d="M34 80L44 94L40 104V111H53L52 104L56 92L58 80Z"/><path d="M70 82L73 98V111H86L84 104L83 84Z"/></g>
+<path d="M18 74Q18 60 36 60H72Q88 58 94 68L92 86L93 104L98 107V112H82L81 94L72 88Q58 92 46 88Q40 96 36 98L34 104L39 107V112H23L22 99L26 88Q18 84 18 74Z" fill="#f1efe2"/>
+<path d="M18 74Q18 84 26 88L22 99L23 112H28L28 100L34 88Q50 84 74 86L81 94L82 112H87L85 88Q70 76 42 80Q26 82 18 74Z" fill="#cfd3c4"/>
+<g fill="#70796f"><ellipse cx="30" cy="69" rx="3.500" ry="2.500"/><ellipse cx="39" cy="74" rx="3" ry="2.200"/><ellipse cx="28" cy="79" rx="2.600" ry="2"/><ellipse cx="74" cy="76" rx="2.800" ry="2.200"/><ellipse cx="66" cy="81" rx="2.400" ry="1.800"/><ellipse cx="88" cy="88" rx="2" ry="2.600"/></g>
+<path d="M82 58L84 46L92 51Q98 49 103 52L110 47L111 59Q117 65 114 72Q113 79 103 80Q91 80 86 72Z" fill="#f1efe2"/><path d="M82 58L86 72Q91 80 103 80Q108 80 111 77Q98 76 94 66Q90 58 84 46Z" fill="#cfd3c4"/><path d="M98 63l6 2-5 2ZM110 65l4-1.500-1 3.500Z" fill="#157f73"/><path d="M106 70h5l-2.500 3ZM103 76q5 2 8-1" fill="#4a4038"/><path d="M80 68Q87 78 96 80L93 86Q82 82 77 71Z" fill="#2a9aa0"/><circle cx="90" cy="80" r="2.600" fill="#f2cf73"/>
+<path d="M42 60H72L68 74Q56 78 46 72Z" fill="#1f7f86"/><path d="M42 60H72L71 64H43Z" fill="#f2cf73"/>
+<path d="M48 26Q30 40 32 70Q40 66 46 70L56 40Z" fill="#245a3c"/>
+<path d="M48 62Q46 44 51 37Q59 33 67 37Q70 50 66 63Z" fill="#2f8f95"/><path d="M48 62Q46 44 51 37L57 35Q53 50 57 63Z" fill="#1b626b"/><path d="M52 60L68 60L73 74L70 86L62 86L64 75Z" fill="#5a4030"/><path d="M61 84h10l5 5H61Z" fill="#33231a"/>
+<path d="M56 28h7v8q-4 3-7 0Z" fill="#c4906c"/><g transform="translate(-22 1)"><path d="M99 6Q108 16 107 28Q117 38 107 49Q108 62 97 73Q103 58 102 49Q109 38 102 29Q104 18 99 6Z" fill="#f2cf73"/><path d="M99 7L74 39L97 72" fill="none" stroke="#fbf5dd" stroke-width="1"/><path d="M70 38.2H113L110 35.5L119 39L110 42.5L113 39.8H70Z" fill="#fbf5dd"/><path d="M86 35L108 36V42L86 43Z" fill="#f0c6a0"/><path d="M96 35h8v9h-8Z" fill="#1b626b"/><path d="M75 36L64 38L54 41Q53 45 57 46L77 42Z" fill="#f0c6a0"/><path d="M54 41Q53 45 57 46L66 45V38Z" fill="#1b626b"/></g>
+<path d="M53 17Q60 12 67 17L68 22L70 25L67.500 26L66 31Q61 34 56 30Q52 25 53 17Z" fill="#f0c6a0"/><path d="M63 22.500l4-.8v2.200Z" fill="#14231d"/>
+<path d="M48 34Q44 12 59 7Q69 9 69 18Q62 13 58 19L56 31Q54 36 48 34Z" fill="#2f7a4d"/><path d="M59 7Q69 9 69 18Q62 13 58 19Q57 12 59 7Z" fill="#49a066"/><path d="M57 23L46 15L54 29Z" fill="#f0c6a0"/>`};
+const spr=t=>`<svg viewBox="0 0 120 120" aria-hidden="true">${P[t]}</svg>`;
 const sg=s=>`<i class="sg ${S[s][1]}" style="font-style:normal" aria-hidden="true">${s}</i>`;
 const nm=x=>t(S[x.s][0])+(x.l?' '+x.l:'');
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
@@ -204,7 +266,7 @@ function show(i){
  cur=i;const x=R[i];put('vival-r',i);
  document.querySelectorAll('#nav button').forEach((b,j)=>b.setAttribute('aria-current',j===i));
  $('rt').textContent='Round '+x.r;$('pv').disabled=!i;$('nx').disabled=i===7;$('og').textContent=x.o;
- $('foe').innerHTML=x.f.length?x.f.map(([p,n,l,k])=>`<div>${spr(p).repeat(n||1)}<b>${n?n+' ':''}${t(l)}</b>${k?`<span class="k">${t('Precisam morrer antes do Chaos')}</span>`:''}${n?'':`<span class="none">${t('Quantidade não informada no setup')}</span>`}</div>`).join(''):`<p class="none">${t('O setup não informa a composição deste round.')}</p>`;
+ $('foe').innerHTML=x.f.length?x.f.map(([p,n,l,k])=>`<div>${spr(p)}<span><b>${n?`<i>${n}</i> `:''}${t(l)}</b>${k?`<span class="k">${t('Precisam morrer antes do Chaos')}</span>`:''}${n?'':`<span class="none">${t('Quantidade não informada no setup')}</span>`}</span></div>`).join(''):`<p class="none">${t('O setup não informa a composição deste round.')}</p>`;
  $('plan').innerHTML=x.t.map(([h,s],ti)=>`<div class="turn"><h3>${t(h||'O que fazer')}</h3>${s.map((y,k)=>y.g?`<div class="gate">${t(y.g)}</div>`:`<button class="act" data-k="${x.r}-${ti}-${k}" aria-pressed="${done.has(x.r+'-'+ti+'-'+k)}">${sg(y.s)}<span class="tx"><strong>${nm(y)}</strong>${y.n?`<small>${t(y.n)}</small>`:''}</span><span class="ck"></span></button>`).join('')}</div>`).join('');
 }
 const go=i=>{if(i<0||i>7)return;if(location.hash!=='#r'+R[i].r)location.hash='r'+R[i].r;show(i)};
