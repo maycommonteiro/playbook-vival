@@ -27,7 +27,7 @@ header p{margin-top:10px;max-width:44ch;font-size:17px;text-shadow:0 1px 10px #0
 .lg{position:absolute;top:14px;right:clamp(16px,5vw,56px);display:flex;border:1px solid var(--gold);border-radius:8px;overflow:hidden;background:#04121dcc}
 .lg button{width:46px;font-weight:800;color:var(--gold)}.lg button[aria-pressed=true]{background:var(--gold);color:#04121d}.lg button:focus-visible{outline-offset:-4px}
 .tb{position:absolute;top:14px;left:clamp(16px,5vw,56px);display:flex;gap:22px}.tb button{padding:0;font-weight:800;font-size:17px;color:var(--ink);border-bottom:3px solid transparent;text-shadow:0 1px 8px #04121d}.tb button:hover{border-color:#dcb67388}.tb button[aria-current=true]{color:var(--gold);border-color:var(--gold)}
-.bp,[data-view=b] :is(#nav,#fight,#cola,#prep,#conf,header p:not(.bp)),body:not([data-view=b]) #best{display:none}[data-view=b] .bp{display:block}
+.bp,[data-view=b] :is(#nav,#req,#fight,#cola,#prep,#conf,header p:not(.bp)),body:not([data-view=b]) #best{display:none}[data-view=b] .bp{display:block}
 [data-view=b] header .in{min-height:250px}
 nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,1.4vw,16px);align-items:end;margin-top:auto;padding-top:26px}
 nav button{padding:0;height:88px;font:clamp(25px,4vw,36px)/1 VT323,monospace;color:#d9e2da;background:linear-gradient(100deg,#50707a,#2b4650 60%,#1c333d);clip-path:polygon(14% 12%,46% 0,84% 7%,100% 34%,96% 100%,3% 100%,0 40%);transition:height .2s}
@@ -86,6 +86,17 @@ h3{font-size:25px;margin-bottom:12px}
 .rs{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px!important}.rs button{border:1px solid var(--line);border-radius:8px;padding:0 12px;display:flex;align-items:center;gap:8px;font-size:15px}.rs button:hover{border-color:var(--gold)}.rs b{font:27px/1 VT323,monospace;color:var(--gold)}
 </style>
 <main id="best"><div class="in"><div class="top"><h2 data-t>Bestiário</h2><input id="q" type="search" autocomplete="off"></div><p class="hn" data-t>Quanto menor a barra, menos o inimigo resiste. Números lidos com Keen Eye.</p><div id="bg"></div></div></main>
+<style>
+#req{background:#123c36;border-top:3px solid var(--gold);padding-block:22px 24px}#req+main{border-top:0!important}
+#req h2{font-size:29px}#req dl{display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-content:space-between;gap:14px 32px;margin:14px 0 0}
+#req dt{font:44px/1 VT323,monospace;color:var(--gold)}#req dd{margin:4px 0 0;line-height:1.4;max-width:34ch}#req dd b{display:block;font-size:17px}
+@media(max-width:680px){#req dl{grid-template-columns:minmax(0,1fr)}#req dl>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:start}#req dt{font-size:32px}}
+</style>
+<section id="req"><div class="in"><h2 data-t>Requisitos do time de 5 chars</h2><dl>
+<div><dt>120+</dt><dd data-t><b>Chaos Resist</b>Mínimo para todos os chars</dd></div>
+<div><dt>1211+</dt><dd data-t><b>Speed</b>Mínimo para todos. Passa o Dorg (1210), o Melf (1100) e a Felf (990)</dd></div>
+<div><dt data-t>Último</dt><dd data-t><b>Humie</b>Precisa ser o mais lento dos 5, sem ficar abaixo do mínimo de speed</dd></div>
+</dl></div></section>
 <main id="fight"><div class="in"><div class="top"><h2 id="rt"></h2><div class="mv"><button id="pv" data-t>Anterior</button><button id="nx" data-t>Próximo</button><button id="cl" data-t>Desmarcar</button></div></div>
 <div class="go"><section><h3 data-t>Inimigos</h3><div class="foe" id="foe"></div><div class="og"><span data-t>No seu setup</span><q id="og" lang="en"></q></div></section><section id="plan"></section></div></div></main>
 
@@ -195,6 +206,12 @@ const E={
  "Sem resistência": "No resistance",
  "Ficha ainda não registrada.": "Stats not recorded yet.",
  "Quanto menor a barra, menos o inimigo resiste. Números lidos com Keen Eye.": "The shorter the bar, the less the enemy resists. Numbers read with Keen Eye.",
+ "Requisitos do time de 5 chars": "Requirements for the team of 5 chars",
+ "<b>Chaos Resist</b>Mínimo para todos os chars": "<b>Chaos Resist</b>Minimum for every char",
+ "<b>Speed</b>Mínimo para todos. Passa o Dorg (1210), o Melf (1100) e a Felf (990)": "<b>Speed</b>Minimum for everyone. Beats Dorg (1210), Melf (1100) and Felf (990)",
+ "Último": "Last",
+ "<b>Humie</b>Precisa ser o mais lento dos 5, sem ficar abaixo do mínimo de speed": "<b>Humie</b>Must be the slowest of the 5, without dropping below the minimum speed",
+ "Todos com Chaos Resist 120+ e Speed 1211+. O humie é o mais lento dos 5.": "Everyone needs Chaos Resist 120+ and Speed 1211+. The humie is the slowest of the 5.",
  "Escolher round": "Choose a round",
  "Rounds": "Rounds",
  "Bestiário": "Bestiary",
@@ -357,7 +374,7 @@ $('rows').innerHTML=R.map((x,i)=>`<div class="row"><button data-i="${i}" aria-la
 $('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 27, 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No turno 1 do round 30, o pet usa a pot no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${t(h)}</b><p>${t(p)}</p></span></div>`).join('');
 };
 $('rows').onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);$('fight').scrollIntoView()}};
-$('cp').onclick=async()=>{const out='PLAYBOOK VIVAL\n'+R.map(x=>`\nR${x.r}\n`+x.t.map(([h,s])=>(h?t(h)+': ':'')+s.map(y=>y.g?`[${t(y.g)}]`:nm(y)+(y.n?` (${t(y.n)})`:'')).join(' > ')).join('\n')).join('\n');
+$('cp').onclick=async()=>{const out='PLAYBOOK VIVAL\n'+t('Todos com Chaos Resist 120+ e Speed 1211+. O humie é o mais lento dos 5.')+'\n'+R.map(x=>`\nR${x.r}\n`+x.t.map(([h,s])=>(h?t(h)+': ':'')+s.map(y=>y.g?`[${t(y.g)}]`:nm(y)+(y.n?` (${t(y.n)})`:'')).join(' > ')).join('\n')).join('\n');
  try{await navigator.clipboard.writeText(out);$('cp').textContent=t('Copiado')}catch{$('cp').textContent=t('Não deu para copiar')}setTimeout(()=>$('cp').textContent=t('Copiar para o time'),2000)};
 const from=()=>R.findIndex(x=>'#r'+x.r===location.hash);
 addEventListener('hashchange',()=>{if(location.hash==='#bestiario')return view('b');const i=from();if(i>=0||!location.hash)view('r');if(i>=0&&i!==cur)show(i)});
