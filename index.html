@@ -89,16 +89,24 @@ h3{font-size:25px;margin-bottom:12px}
 </style>
 <main id="best"><div class="in"><div class="top"><h2 data-t>Bestiário</h2><input id="q" type="search" autocomplete="off"></div><p class="hn" data-t>Quanto menor a barra, menos o inimigo resiste. Números lidos com Keen Eye.</p><div id="bg"></div></div></main>
 <style>
-#req{background:#123c36;border-top:3px solid var(--gold);padding-block:22px 24px}#req+main{border-top:0!important}
-#req h2{font-size:29px}#req dl{display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-content:space-between;gap:14px 32px;margin:14px 0 0}
-#req dt{font:44px/1 VT323,monospace;color:var(--gold)}#req dd{margin:4px 0 0;line-height:1.4;max-width:34ch}#req dd b{display:block;font-size:17px}
-@media(max-width:680px){#req dl{grid-template-columns:minmax(0,1fr)}#req dl>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:start}#req dt{font-size:32px}}
+#req{background:#123c36;border-top:3px solid var(--gold);padding-block:24px 28px}#req+main{border-top:0!important}
+.rq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px clamp(28px,5vw,64px)}
+#req h2{font-size:26px}#req dl{margin:12px 0 0;display:grid;gap:12px}
+#req dl>div{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:start}
+#req dt{font:32px/1 VT323,monospace;color:var(--gold)}#req dd{margin:0;line-height:1.4}#req dd b{display:block;font-size:17px}
+.bn{margin-top:24px;border:1px solid var(--gold);border-radius:12px;padding:14px 18px}.bn b{color:var(--gold);font-size:18px}.bn p{max-width:none;margin-top:2px}
 </style>
-<section id="req"><div class="in"><h2 data-t>Requisitos do time de 5 chars</h2><dl>
+<section id="req"><div class="in"><div class="rq"><div><h2 data-t>Requisitos do time de 5 chars</h2><dl>
 <div><dt>120+</dt><dd data-t><b>Chaos Resist</b>Mínimo para todos os chars</dd></div>
 <div><dt>1211+</dt><dd data-t><b>Speed</b>Mínimo para todos. Passa o Dorg (1210), o Melf (1100) e a Felf (990)</dd></div>
 <div><dt data-t>Último</dt><dd data-t><b>Humie</b>Precisa ser o mais lento dos 5, sem ficar abaixo do mínimo de speed</dd></div>
-</dl></div></section>
+</dl></div><div><h2 data-t>Requisitos dos pets</h2><dl>
+<div><dt>120+</dt><dd data-t><b>Dodge</b>Mínimo para todos os pets, quanto mais melhor</dd></div>
+<div><dt data-t>Lentos</dt><dd data-t><b>Speed</b>Em geral, mais lentos que os chars. No round 30, 1 pet tank abaixo de 220</dd></div>
+<div><dt data-t>Alto</dt><dd data-t><b>HP</b>Boa vida, para aguentar a run</dd></div>
+</dl></div></div>
+<div class="bn"><b data-t>Bônus opcional: 2 ou mais pets de STR com Berserker e Pierce</b><p data-t>Ajudam muito a matar mobs com muita vida ou com resistência a Drain, como Regus, Dorg e Felf. A run fica mais rápida.</p></div>
+</div></section>
 <main id="fight"><div class="in"><div class="top"><h2 id="rt"></h2><div class="mv"><button id="pv" data-t>Anterior</button><button id="nx" data-t>Próximo</button><button id="cl" data-t>Desmarcar</button></div></div>
 <div class="go"><section><h3 data-t>Inimigos</h3><div class="foe" id="foe"></div><div class="og"><span data-t>No seu setup</span><q id="og" lang="en"></q></div></section><section id="plan"></section></div></div></main>
 
@@ -126,6 +134,12 @@ h3{font-size:25px;margin-bottom:12px}
 <li data-t><b>Round 28, turno 3:</b> “2nd bottom felf” pode ser o alvo só do Frailty IV ou também dos dois Drain. Aqui está só no Frailty.</li>
 <li data-t><b>Round 30:</b> os turnos 2 e 3 citam apenas Frailty IV. As outras ações do time não foram informadas. Li “everyone” como todos os inimigos sem mana.</li>
 </ul></div></section>
+
+<style>
+footer{border-top:3px solid var(--gold);background:#04121d;padding-block:30px 34px;text-align:center}
+footer p{margin:auto;color:var(--soft)}footer b{font:italic 700 27px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--gold);margin-inline:3px}
+</style>
+<footer><div class="in"><p data-t>Desenvolvido por <b>Scorpy</b> em colaboração com <b>Byakugan</b></p></div></footer>
 
 <script>
 {
@@ -219,6 +233,17 @@ const E={
  "Boss dos rounds 29 e 30": "Boss of rounds 29 and 30",
  "shell shocker (boss)": "shell shocker (boss)",
  "flamavians (boss)": "flamavians (boss)",
+ "Requisitos dos pets": "Pet requirements",
+ "<b>Dodge</b>Mínimo para todos os pets, quanto mais melhor": "<b>Dodge</b>Minimum for every pet, the more the better",
+ "Lentos": "Slow",
+ "<b>Speed</b>Em geral, mais lentos que os chars. No round 30, 1 pet tank abaixo de 220": "<b>Speed</b>Generally slower than the chars. In round 30, 1 tank pet under 220",
+ "Alto": "High",
+ "<b>HP</b>Boa vida, para aguentar a run": "<b>HP</b>Plenty of health to last the run",
+ "Bônus opcional: 2 ou mais pets de STR com Berserker e Pierce": "Optional bonus: 2 or more STR pets with Berserker and Pierce",
+ "Ajudam muito a matar mobs com muita vida ou com resistência a Drain, como Regus, Dorg e Felf. A run fica mais rápida.": "They help a lot to kill mobs with high HP or Drain resistance, such as Regus, Dorg and Felf. The run goes faster.",
+ "Pets: Dodge 120+, HP alto e mais lentos que os chars.": "Pets: Dodge 120+, high HP and slower than the chars.",
+ "Bônus: pets de STR com Berserker e Pierce ajudam a matar mais rápido.": "Bonus: STR pets with Berserker and Pierce help kill it faster.",
+ "Desenvolvido por <b>Scorpy</b> em colaboração com <b>Byakugan</b>": "Developed by <b>Scorpy</b> in collaboration with <b>Byakugan</b>",
  "Escolher round": "Choose a round",
  "Rounds": "Rounds",
  "Bestiário": "Bestiary",
@@ -360,10 +385,10 @@ elf:`<defs><radialGradient id="gelf" cx=".62" cy=".3" r=".9"><stop stop-color="#
 // v = [HP, mana, ataque, defesa, velocidade]; z = resistências na ordem de Z.
 const Z=['Fire','Ice','Evil','Flash','Melee','Frailty','Poison','Chaos','Hypnotize','Stun','Death','Drain'];
 const B=[
-{k:'regu',n:'Regus',a:'regu, regues',v:[1787500,30000,330000,0,1980],z:[0,0,0,0,78,0,56,97,83,0,225,100],d:'Mantenha travado com Hypnotize até os cents morrerem, depois use Chaos.'},
-{k:'borg',n:'Dorg',a:'MW2 borg',v:[1567500,250000,110000,0,1210],z:[0,0,0,0,82,97,97,225,97,83,225,100],d:'No round 26, só hypno lock. No 27, Stun II, Frailty IV e hypno lock.'},
+{k:'regu',str:1,n:'Regus',a:'regu, regues',v:[1787500,30000,330000,0,1980],z:[0,0,0,0,78,0,56,97,83,0,225,100],d:'Mantenha travado com Hypnotize até os cents morrerem, depois use Chaos.'},
+{k:'borg',str:1,n:'Dorg',a:'MW2 borg',v:[1567500,250000,110000,0,1210],z:[0,0,0,0,82,97,97,225,97,83,225,100],d:'No round 26, só hypno lock. No 27, Stun II, Frailty IV e hypno lock.'},
 {k:'elf',n:'Melf',a:'elf, male elf, MW2 cent',v:[1127500,350000,109973,23,1100],z:[0,0,0,0,0,102,97,111,97,83,225,42],d:'No round 26, só hypno lock. No 27, Stun II, Frailty IV e hypno lock.'},
-{k:'felf',n:'Felf',a:'female elf',v:[2667500,650000,55000,47,990],z:[0,0,0,0,0,97,97,121,225,83,225,8],d:'No round 28, Drain na do meio no turno 1, na do topo e na de baixo no turno 2, e Frailty IV na 2nd bottom no turno 3.'},
+{k:'felf',str:1,n:'Felf',a:'female elf',v:[2667500,650000,55000,47,990],z:[0,0,0,0,0,97,97,121,225,83,225,8],d:'No round 28, Drain na do meio no turno 1, na do topo e na de baixo no turno 2, e Frailty IV na 2nd bottom no turno 3.'},
 {k:'shell',n:'Shell Shocker',a:'',boss:'Boss do round 30',d:'Leve pelo menos 1 pet tank com menos de 220 de speed para usar pot ou heal no centaur. O Shell Shocker tem 220; sem esse pet, o round pode ser comprometido.',v:[15647500,1650000,55000,57,220],z:[0,0,0,0,0,111,116,225,97,225,225,43]},
 {k:'flam',n:'Flamavian',a:'',boss:'Boss dos rounds 29 e 30',v:[4647500,650000,55000,22,2530],z:[0,0,0,0,0,97,97,111,225,111,225,17]},
 {k:'morg',n:'Morg',a:'borg, male borg',v:[675000,150000,108000,0,5400],z:[0,0,0,0,78,0,56,83,71,0,115,100]},
@@ -392,7 +417,7 @@ function res(z){
 function beasts(){
  const q=norm($('q').value.trim()).replace(/^(round|r)\s*(?=\d)/,'');
  const L=B.map(b=>({...b,w:R.flatMap((x,i)=>x.f.filter(y=>y[0]===b.k).map(y=>[i,x.r,y[1]]))})).filter(b=>!q||(/^\d+$/.test(q)?b.w.some(w=>w[1]==q):norm([b.n,b.a,b.s||'',b.boss?'boss':''].join(' ')).includes(q)));
- $('bg').innerHTML=L.map(b=>`<article>${spr(b.k)}<div><h3>${b.n}</h3>${b.boss?`<div class="bo">${t(b.boss)}</div>`:''}${b.a?`<div class="ak">${t('Também chamado de')}: ${b.a}</div>`:''}</div><dl>${b.w.length?`<div><dt>${t('Aparece em')}</dt><dd class="rs">${b.w.map(w=>`<button data-i="${w[0]}" aria-label="Round ${w[1]}: ${w[2]}"><b>${w[1]}</b>×${w[2]}</button>`).join('')}</dd></div>`:''}${b.v?`<div class="st">${['HP','Mana','Ataque','Defesa','Velocidade'].map((x,i)=>`<div><dt>${t(x)}</dt><dd>${b.v[i].toLocaleString(lang==='en'?'en-US':'pt-BR')}</dd></div>`).join('')}</div>${res(b.z)}`:`<div class="ak">${t('Ficha ainda não registrada.')}</div>`}${b.s?`<div><dt>${t('Skills')}</dt><dd>${b.s}</dd></div>`:''}${b.d?`<div><dt>${t('Como lidar')}</dt><dd>${t(b.d)}</dd></div>`:''}</dl></article>`).join('')||`<p>${t('Nenhum inimigo encontrado. Tente outro nome ou número de round.')}</p>`;
+ $('bg').innerHTML=L.map(b=>`<article>${spr(b.k)}<div><h3>${b.n}</h3>${b.boss?`<div class="bo">${t(b.boss)}</div>`:''}${b.a?`<div class="ak">${t('Também chamado de')}: ${b.a}</div>`:''}</div><dl>${b.w.length?`<div><dt>${t('Aparece em')}</dt><dd class="rs">${b.w.map(w=>`<button data-i="${w[0]}" aria-label="Round ${w[1]}: ${w[2]}"><b>${w[1]}</b>×${w[2]}</button>`).join('')}</dd></div>`:''}${b.v?`<div class="st">${['HP','Mana','Ataque','Defesa','Velocidade'].map((x,i)=>`<div><dt>${t(x)}</dt><dd>${b.v[i].toLocaleString(lang==='en'?'en-US':'pt-BR')}</dd></div>`).join('')}</div>${res(b.z)}`:`<div class="ak">${t('Ficha ainda não registrada.')}</div>`}${b.s?`<div><dt>${t('Skills')}</dt><dd>${b.s}</dd></div>`:''}${b.d?`<div><dt>${t('Como lidar')}</dt><dd>${t(b.d)}${b.str?' '+t('Bônus: pets de STR com Berserker e Pierce ajudam a matar mais rápido.'):''}</dd></div>`:''}</dl></article>`).join('')||`<p>${t('Nenhum inimigo encontrado. Tente outro nome ou número de round.')}</p>`;
 }
 function view(v){document.body.dataset.view=v;document.querySelectorAll('#tb button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v))}
 $('tb').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v==='b'){location.hash='bestiario';view('b')}else go(cur)};
@@ -400,7 +425,7 @@ $('q').oninput=beasts;
 $('bg').onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);scrollTo(0,0)}};
 const go=i=>{if(i<0||i>7)return;view('r');if(location.hash!=='#r'+R[i].r)location.hash='r'+R[i].r;show(i)};
 $('cl').onclick=()=>{[...done].filter(k=>k.startsWith(R[cur].r+'-')).forEach(k=>done.delete(k));put('vival-done',[...done]);show(cur)};
-$('nav').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)};
+$('nav').onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);if($('fight').getBoundingClientRect().top>innerHeight*.6)$('fight').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
 $('pv').onclick=()=>go(cur-1);$('nx').onclick=()=>go(cur+1);
 addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.target.id==='q'||document.body.dataset.view==='b')return;if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
 $('plan').onclick=e=>{const b=e.target.closest('.act');if(!b)return;const k=b.dataset.k;done.has(k)?done.delete(k):done.add(k);b.setAttribute('aria-pressed',done.has(k));put('vival-done',[...done])};
@@ -409,7 +434,7 @@ $('rows').innerHTML=R.map((x,i)=>`<div class="row"><button data-i="${i}" aria-la
 $('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 27, 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No round 30, precisa ser tank e ter menos de 220 de speed, para usar pot ou heal no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${t(h)}</b><p>${t(p)}</p></span></div>`).join('');
 };
 $('rows').onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);$('fight').scrollIntoView()}};
-$('cp').onclick=async()=>{const out='PLAYBOOK VIVAL\n'+t('Todos com Chaos Resist 120+ e Speed 1211+. O humie é o mais lento dos 5.')+'\n'+R.map(x=>`\nR${x.r}\n`+(x.w?'! '+t(x.w)+'\n':'')+x.t.map(([h,s])=>(h?t(h)+': ':'')+s.map(y=>y.g?`[${t(y.g)}]`:nm(y)+(y.n?` (${t(y.n)})`:'')).join(' > ')).join('\n')).join('\n');
+$('cp').onclick=async()=>{const out='PLAYBOOK VIVAL\n'+t('Todos com Chaos Resist 120+ e Speed 1211+. O humie é o mais lento dos 5.')+'\n'+t('Pets: Dodge 120+, HP alto e mais lentos que os chars.')+'\n'+t('Bônus opcional: 2 ou mais pets de STR com Berserker e Pierce')+'\n'+R.map(x=>`\nR${x.r}\n`+(x.w?'! '+t(x.w)+'\n':'')+x.t.map(([h,s])=>(h?t(h)+': ':'')+s.map(y=>y.g?`[${t(y.g)}]`:nm(y)+(y.n?` (${t(y.n)})`:'')).join(' > ')).join('\n')).join('\n');
  try{await navigator.clipboard.writeText(out);$('cp').textContent=t('Copiado')}catch{$('cp').textContent=t('Não deu para copiar')}setTimeout(()=>$('cp').textContent=t('Copiar para o time'),2000)};
 const from=()=>R.findIndex(x=>'#r'+x.r===location.hash);
 addEventListener('hashchange',()=>{if(location.hash==='#bestiario')return view('b');const i=from();if(i>=0||!location.hash)view('r');if(i>=0&&i!==cur)show(i)});
