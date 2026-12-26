@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Playbook Vival R23–R30</title>
-<meta name="claude:search" content="Playbook em português para os rounds 23 a 30 do Vival no Myth War Online. A pessoa escolhe o round numa fileira de pedras rúnicas, segue as ações de cada turno, marca o que já fez e copia o resumo para o time. Visual de noite na floresta com dourado e pergaminho. Também é um guia, strategy guide ou cola de batalha.">
+<meta name="claude:search" content="Playbook em português e inglês, com botão de idioma, para os rounds 23 a 30 do Vival no Myth War Online. A pessoa escolhe o round numa fileira de pedras rúnicas, segue as ações de cada turno, marca o que já fez e copia o resumo para o time. Visual de noite na floresta com dourado e pergaminho. Também é um guia, strategy guide ou cola de batalha.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&family=Nunito:wght@400;600;800&family=VT323&display=swap">
 <style>
 :root{color-scheme:dark;--night:#04121d;--deep:#0a2230;--line:#2a4a55;--ink:#f4efe0;--soft:#b9c6c3;--gold:#dcb673;--paper:#f3ecdb;--brown:#2e2313;--umber:#6d5227;--ctl:#7fd0b2;--mana:#dcb673;--def:#93b9ea;--pet:#e79a86}
@@ -20,9 +20,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 <style>
 header{position:relative;isolation:isolate;overflow:hidden;background:#0a2c39}
 header>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-header .in{display:flex;flex-direction:column;min-height:clamp(330px,46vh,430px);padding-top:clamp(28px,5vw,52px)}
+header .in{position:relative;width:100%;display:flex;flex-direction:column;min-height:clamp(330px,46vh,430px);padding-top:clamp(28px,5vw,52px)}
+@media(max-width:560px){header .in{padding-top:70px}header p{max-width:290px;font-size:16px}}
 h1{font-size:clamp(42px,7vw,68px);text-shadow:0 2px 18px #04121d}
 header p{margin-top:10px;max-width:44ch;font-size:17px;text-shadow:0 1px 10px #04121d}
+.lg{position:absolute;top:14px;right:clamp(16px,5vw,56px);display:flex;border:1px solid var(--gold);border-radius:8px;overflow:hidden;background:#04121dcc}
+.lg button{width:46px;font-weight:800;color:var(--gold)}.lg button[aria-pressed=true]{background:var(--gold);color:#04121d}.lg button:focus-visible{outline-offset:-4px}
 nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,1.4vw,16px);align-items:end;margin-top:auto;padding-top:26px}
 nav button{padding:0;height:88px;font:clamp(25px,4vw,36px)/1 VT323,monospace;color:#d9e2da;background:linear-gradient(100deg,#50707a,#2b4650 60%,#1c333d);clip-path:polygon(14% 12%,46% 0,84% 7%,100% 34%,96% 100%,3% 100%,0 40%);transition:height .2s}
 nav button:nth-child(even){clip-path:polygon(8% 20%,38% 3%,72% 0,97% 20%,100% 100%,0 100%,2% 52%)}
@@ -36,7 +39,7 @@ nav button:focus-visible{outline:0;text-decoration:underline;text-underline-offs
 <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#04121d"/><stop offset="1" stop-color="#1d6464"/></linearGradient><linearGradient id="mo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbeec7"/><stop offset="1" stop-color="#d9ae62"/></linearGradient></defs>
 <rect width="1200" height="430" fill="url(#sk)"/>
 <circle cx="880" cy="165" r="150" fill="#e9c988" opacity=".1"/><circle cx="880" cy="165" r="104" fill="url(#mo)"/><g fill="#c89d56" opacity=".45"><ellipse cx="848" cy="138" rx="22" ry="17"/><ellipse cx="912" cy="196" rx="30" ry="20"/><circle cx="922" cy="122" r="10"/></g>
-<g fill="#f4efe0"><circle cx="90" cy="60" r="1.6"/><circle cx="260" cy="34" r="1.2"/><circle cx="470" cy="76" r="1.8"/><circle cx="610" cy="40" r="1.3"/><circle cx="700" cy="110" r="1.5"/><circle cx="1090" cy="50" r="1.8"/><circle cx="1150" cy="130" r="1.2"/></g>
+<g fill="#f4efe0"><circle cx="90" cy="60" r="1.6"/><circle cx="260" cy="34" r="1.2"/><circle cx="560" cy="26" r="1.3"/><circle cx="700" cy="110" r="1.5"/><circle cx="1090" cy="50" r="1.8"/><circle cx="1150" cy="130" r="1.2"/></g>
 <path d="M0 300Q120 210 250 270T520 250T780 275T1010 235T1200 280V430H0Z" fill="#1a5558"/>
 <path d="M745 330V205Q745 95 880 95T1015 205V330H968V212Q968 142 880 142T792 212V330Z" fill="#0d3540"/>
 <path d="M745 330V205Q745 95 880 95V108Q760 108 760 208V330Z" fill="#2e6a6c"/><path d="M858 86H902L894 146H866Z" fill="#164450"/><path d="M730 322H806V338H730ZM954 322H1030V338H954Z" fill="#164450"/>
@@ -44,7 +47,7 @@ nav button:focus-visible{outline:0;text-decoration:underline;text-underline-offs
 <g fill="#072129"><path d="M1108 430Q1126 260 1088 150L1112 158Q1122 100 1106 40L1134 100Q1150 60 1180 30Q1158 120 1160 190Q1158 320 1190 430Z"/><path d="M1010 60Q1050 0 1120 12T1200 0V150Q1160 128 1130 142T1070 118T1010 60Z"/><path d="M0 430V360Q40 330 70 372Q100 340 130 380Q180 360 200 430Z"/></g>
 <path d="M0 395Q300 365 600 388T1200 378V430H0Z" fill="#04121d"/>
 </svg>
-<div class="in"><h1>Playbook Vival</h1><p>Rounds 23 a 30. Até o 27 você controla o campo; do 28 em diante, seca a mana do inimigo antes de travar.</p><nav id="nav" aria-label="Escolher round"></nav></div>
+<div class="in"><div class="lg" id="lg" role="group" aria-label="Idioma / Language"><button data-l="pt" lang="pt-BR" aria-label="Português">PT</button><button data-l="en" lang="en" aria-label="English">EN</button></div><h1>Playbook Vival</h1><p data-t>Rounds 23 a 30. Até o 27 você controla o campo; do 28 em diante, seca a mana do inimigo antes de travar.</p><nav id="nav" aria-label="Escolher round"></nav></div>
 </header>
 
 <style>
@@ -66,8 +69,8 @@ h3{font-size:25px;margin-bottom:12px}
 .og{margin-top:22px;font-size:15px;color:var(--soft)}.og q{display:block;white-space:pre-line;font:20px/1.25 VT323,monospace;color:var(--ink);quotes:none;margin-top:4px;overflow-wrap:anywhere}
 @media(max-width:680px){.go{grid-template-columns:minmax(0,1fr)}.foe svg{width:32px;height:39px}}
 </style>
-<main id="fight"><div class="in"><div class="top"><h2 id="rt"></h2><div class="mv"><button id="pv">Anterior</button><button id="nx">Próximo</button><button id="cl">Desmarcar</button></div></div>
-<div class="go"><section><h3>Inimigos</h3><div class="foe" id="foe"></div><div class="og">No seu setup<q id="og"></q></div></section><section id="plan"></section></div></div></main>
+<main id="fight"><div class="in"><div class="top"><h2 id="rt"></h2><div class="mv"><button id="pv" data-t>Anterior</button><button id="nx" data-t>Próximo</button><button id="cl" data-t>Desmarcar</button></div></div>
+<div class="go"><section><h3 data-t>Inimigos</h3><div class="foe" id="foe"></div><div class="og"><span data-t>No seu setup</span><q id="og" lang="en"></q></div></section><section id="plan"></section></div></div></main>
 
 <style>
 #cola{background:var(--paper);color:var(--brown);padding-block:clamp(40px,6vw,72px)}
@@ -79,7 +82,7 @@ h3{font-size:25px;margin-bottom:12px}
 .seq span{display:inline-flex;gap:7px;align-items:center;font-weight:600}.seq em{font-style:normal;color:var(--umber);font-weight:800}
 .seq .sg{width:28px;height:28px;font-size:19px;font-weight:400}
 </style>
-<section id="cola"><div class="in"><div class="top"><h2>A cola dos oito rounds</h2><button class="cp" id="cp">Copiar para o time</button></div><div id="rows"></div></div></section>
+<section id="cola"><div class="in"><div class="top"><h2 data-t>A cola dos oito rounds</h2><button class="cp" id="cp" data-t>Copiar para o time</button></div><div id="rows"></div></div></section>
 
 <style>
 #prep{background:#123c36;padding-block:clamp(40px,6vw,72px)}
@@ -87,18 +90,88 @@ h3{font-size:25px;margin-bottom:12px}
 .gl div{display:flex;gap:14px;padding:14px 0;border-top:1px solid #3a6a60}.gl b{display:block;font-size:18px}.gl p{font-size:15.5px;color:#d5e2da}
 #conf{padding-block:clamp(40px,6vw,72px)}#conf ul{margin:20px 0 0;padding-left:20px;display:grid;gap:12px;max-width:74ch}#conf li::marker{color:var(--gold)}
 </style>
-<section id="prep"><div class="in"><h2>O que levar para a luta</h2><div class="gl" id="gl"></div></div></section>
-<section id="conf"><div class="in"><h2>Confirme antes de entrar</h2><ul>
-<li><b>Composição:</b> o setup não lista os inimigos dos rounds 27, 29 e 30. No 28, só cita os felfs que são alvo.</li>
-<li><b>Três ações por turno:</b> nos rounds 28 a 30, li cada linha como as ações do time no mesmo turno, e “hum” no round 28 como o human do seu time.</li>
-<li><b>Round 28, turno 3:</b> “2nd bottom felf” pode ser o alvo só do Frailty IV ou também dos dois Drain. Aqui está só no Frailty.</li>
-<li><b>Round 30:</b> os turnos 2 e 3 citam apenas Frailty IV. As outras ações do time não foram informadas. Li “everyone” como todos os inimigos sem mana.</li>
-<li><b>Regu:</b> mantive a abreviação porque não encontrei o nome completo desse inimigo.</li>
+<section id="prep"><div class="in"><h2 data-t>O que levar para a luta</h2><div class="gl" id="gl"></div></div></section>
+<section id="conf"><div class="in"><h2 data-t>Confirme antes de entrar</h2><ul>
+<li data-t><b>Composição:</b> o setup não lista os inimigos dos rounds 27, 29 e 30. No 28, só cita os felfs que são alvo.</li>
+<li data-t><b>Três ações por turno:</b> nos rounds 28 a 30, li cada linha como as ações do time no mesmo turno, e “hum” no round 28 como o human do seu time.</li>
+<li data-t><b>Round 28, turno 3:</b> “2nd bottom felf” pode ser o alvo só do Frailty IV ou também dos dois Drain. Aqui está só no Frailty.</li>
+<li data-t><b>Round 30:</b> os turnos 2 e 3 citam apenas Frailty IV. As outras ações do time não foram informadas. Li “everyone” como todos os inimigos sem mana.</li>
+<li data-t><b>Regu:</b> mantive a abreviação porque não encontrei o nome completo desse inimigo.</li>
 </ul></div></section>
 
 <script>
 {
 const $=i=>document.getElementById(i);
+// Textos em inglês: a chave é o texto em português.
+const E={
+ "Rounds 23 a 30. Até o 27 você controla o campo; do 28 em diante, seca a mana do inimigo antes de travar.": "Rounds 23 to 30. Up to 27 you control the field; from 28 on, drain the enemy’s mana before you lock.",
+ "Anterior": "Previous",
+ "Próximo": "Next",
+ "Desmarcar": "Uncheck all",
+ "Inimigos": "Enemies",
+ "No seu setup": "In your setup",
+ "A cola dos oito rounds": "All eight rounds at a glance",
+ "Copiar para o time": "Copy for the team",
+ "Copiado": "Copied",
+ "Não deu para copiar": "Couldn’t copy",
+ "O que levar para a luta": "What to bring to the fight",
+ "Confirme antes de entrar": "Check before you go in",
+ "<b>Composição:</b> o setup não lista os inimigos dos rounds 27, 29 e 30. No 28, só cita os felfs que são alvo.": "<b>Enemy lineup:</b> the setup doesn’t list the enemies for rounds 27, 29 and 30. For 28, it only names the felfs being targeted.",
+ "<b>Três ações por turno:</b> nos rounds 28 a 30, li cada linha como as ações do time no mesmo turno, e “hum” no round 28 como o human do seu time.": "<b>Three actions per turn:</b> in rounds 28 to 30, each line is read as the team’s actions in the same turn, and “hum” in round 28 as the human on your team.",
+ "<b>Round 28, turno 3:</b> “2nd bottom felf” pode ser o alvo só do Frailty IV ou também dos dois Drain. Aqui está só no Frailty.": "<b>Round 28, turn 3:</b> “2nd bottom felf” could be the target of Frailty IV alone or of both Drains too. Here it is only on Frailty.",
+ "<b>Round 30:</b> os turnos 2 e 3 citam apenas Frailty IV. As outras ações do time não foram informadas. Li “everyone” como todos os inimigos sem mana.": "<b>Round 30:</b> turns 2 and 3 only mention Frailty IV. The team’s other actions weren’t given. “Everyone” is read as every enemy being out of mana.",
+ "<b>Regu:</b> mantive a abreviação porque não encontrei o nome completo desse inimigo.": "<b>Regu:</b> the abbreviation is kept because this enemy’s full name wasn’t found.",
+ "Pet super lento": "Super slow pet",
+ "Hypno lock: mantenha os inimigos travados": "Hypno lock: keep the enemies locked",
+ "Todos os cents morreram": "All cents are dead",
+ "Troque o Hypnotize por Chaos": "Swap Hypnotize for Chaos",
+ "cents homens": "male cents",
+ "cents": "cents",
+ "humans mulheres": "female humans",
+ "human mulher": "female human",
+ "humans": "humans",
+ "regu": "regu",
+ "regus": "regus",
+ "cents do MW2": "MW2 cents",
+ "borgs do MW2": "MW2 borgs",
+ "felfs (elfas)": "felfs (female elves)",
+ "Por 1 turno, na abertura": "For 1 turn, as the opener",
+ "Na abertura": "As the opener",
+ "Só hypno lock, do início ao fim": "Hypno lock only, start to finish",
+ "Turno 1": "Turn 1",
+ "Turno 2": "Turn 2",
+ "Turno 3": "Turn 3",
+ "Turno 4": "Turn 4",
+ "Fechamento": "Finish",
+ "O que fazer": "What to do",
+ "Alvo: elf do meio-topo (top mid)": "Target: top mid elf",
+ "Quem usa: human": "Cast by: human",
+ "Alvo: felf do topo (top)": "Target: top felf",
+ "Alvo: felf de baixo (bottom)": "Target: bottom felf",
+ "Alvo: 2ª felf de baixo para cima (2nd bottom)": "Target: 2nd bottom felf",
+ "Usa a pot no cent": "Uses the pot on the cent",
+ "Todos ficaram sem mana": "Everyone is out of mana",
+ "Trave com Hypnotize": "Lock with Hypnotize",
+ "Precisam morrer antes do Chaos": "Must die before you use Chaos",
+ "Quantidade não informada no setup": "Number not given in the setup",
+ "O setup não informa a composição deste round.": "The setup doesn’t give the enemy lineup for this round.",
+ "Hypnotize": "Hypnotize",
+ "Chaos": "Chaos",
+ "Stun II e IV": "Stun II and IV",
+ "Drain": "Drain",
+ "Frailty IV": "Frailty IV",
+ "Protect IV": "Protect IV",
+ "Pet super lento e pots": "Super slow pet and pots",
+ "Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.": "Puts the target to sleep. The base of every round. IV in rounds 28 and 29; the level isn’t given for the others.",
+ "Entra nos rounds 23, 24 e 25, só depois que os cents morrem.": "Used in rounds 23, 24 and 25, only after the cents die.",
+ "II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.": "II in rounds 27 and 29. IV in rounds 25 and 30; in 30, two in the same turn.",
+ "Tira HP e mana. Rounds 28, 29 e 30.": "Takes HP and mana. Rounds 28, 29 and 30.",
+ "Tira mana. Rounds 28, 29 e 30.": "Takes mana. Rounds 28, 29 and 30.",
+ "Abre os rounds 28 e 29. No 29, o nível não foi informado.": "Opens rounds 28 and 29. The level isn’t given for 29.",
+ "No turno 1 do round 30, o pet usa a pot no cent.": "In turn 1 of round 30, the pet uses the pot on the cent.",
+ "Escolher round": "Choose a round"
+};
+let lang='pt';const t=x=>lang==='en'?E[x]??x:x;
 const S={HY:['Hypnotize','ctl'],CH:['Chaos','ctl'],ST:['Stun','ctl'],DR:['Drain','mana'],FR:['Frailty','mana'],PR:['Protect','def'],PT:['Pet super lento','pet']};
 const a=(s,l='',n='')=>({s,l,n}),g=t=>({g:t});
 const lock=a('HY','','Hypno lock: mantenha os inimigos travados');
@@ -121,7 +194,7 @@ regu:'<path d="M20 3L35 12V28Q35 40 20 47Q5 40 5 28V12Z" fill="#7d8f73"/><path d
 felf:'<path d="M9 47Q9 25 20 25T31 47Z" fill="#7fb58d"/><path d="M10 14L1 9L11 20ZM30 14L39 9L29 20Z" fill="#f0c9a0"/><path d="M10 34Q7 4 20 4T30 34Z" fill="#e8d28f"/><ellipse cx="20" cy="16" rx="7" ry="8.5" fill="#f6d9b8"/>'};
 const spr=t=>`<svg viewBox="0 0 40 50" aria-hidden="true">${P[t]}</svg>`;
 const sg=s=>`<i class="sg ${S[s][1]}" style="font-style:normal" aria-hidden="true">${s}</i>`;
-const nm=x=>S[x.s][0]+(x.l?' '+x.l:'');
+const nm=x=>t(S[x.s][0])+(x.l?' '+x.l:'');
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 const done=new Set(get('vival-done',[]));
 let cur=0;
@@ -130,8 +203,8 @@ function show(i){
  cur=i;const x=R[i];put('vival-r',i);
  document.querySelectorAll('#nav button').forEach((b,j)=>b.setAttribute('aria-current',j===i));
  $('rt').textContent='Round '+x.r;$('pv').disabled=!i;$('nx').disabled=i===7;$('og').textContent=x.o;
- $('foe').innerHTML=x.f.length?x.f.map(([t,n,l,k])=>`<div>${spr(t).repeat(n||1)}<b>${n?n+' ':''}${l}</b>${k?'<span class="k">Precisam morrer antes do Chaos</span>':''}${n?'':'<span class="none">Quantidade não informada no setup</span>'}</div>`).join(''):'<p class="none">O setup não informa a composição deste round.</p>';
- $('plan').innerHTML=x.t.map(([h,s],ti)=>`<div class="turn"><h3>${h||'O que fazer'}</h3>${s.map((y,k)=>y.g?`<div class="gate">${y.g}</div>`:`<button class="act" data-k="${x.r}-${ti}-${k}" aria-pressed="${done.has(x.r+'-'+ti+'-'+k)}">${sg(y.s)}<span class="tx"><strong>${nm(y)}</strong>${y.n?`<small>${y.n}</small>`:''}</span><span class="ck"></span></button>`).join('')}</div>`).join('');
+ $('foe').innerHTML=x.f.length?x.f.map(([p,n,l,k])=>`<div>${spr(p).repeat(n||1)}<b>${n?n+' ':''}${t(l)}</b>${k?`<span class="k">${t('Precisam morrer antes do Chaos')}</span>`:''}${n?'':`<span class="none">${t('Quantidade não informada no setup')}</span>`}</div>`).join(''):`<p class="none">${t('O setup não informa a composição deste round.')}</p>`;
+ $('plan').innerHTML=x.t.map(([h,s],ti)=>`<div class="turn"><h3>${t(h||'O que fazer')}</h3>${s.map((y,k)=>y.g?`<div class="gate">${t(y.g)}</div>`:`<button class="act" data-k="${x.r}-${ti}-${k}" aria-pressed="${done.has(x.r+'-'+ti+'-'+k)}">${sg(y.s)}<span class="tx"><strong>${nm(y)}</strong>${y.n?`<small>${t(y.n)}</small>`:''}</span><span class="ck"></span></button>`).join('')}</div>`).join('');
 }
 const go=i=>{if(i<0||i>7)return;if(location.hash!=='#r'+R[i].r)location.hash='r'+R[i].r;show(i)};
 $('cl').onclick=()=>{[...done].filter(k=>k.startsWith(R[cur].r+'-')).forEach(k=>done.delete(k));put('vival-done',[...done]);show(cur)};
@@ -139,13 +212,23 @@ $('nav').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)};
 $('pv').onclick=()=>go(cur-1);$('nx').onclick=()=>go(cur+1);
 addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
 $('plan').onclick=e=>{const b=e.target.closest('.act');if(!b)return;const k=b.dataset.k;done.has(k)?done.delete(k):done.add(k);b.setAttribute('aria-pressed',done.has(k));put('vival-done',[...done])};
-$('rows').innerHTML=R.map((x,i)=>`<div class="row"><button data-i="${i}" aria-label="Abrir round ${x.r}">${x.r}</button><div class="seq">${x.t.map(([h,s])=>`<div>${h?`<em>${h}</em>`:''}${s.map(y=>y.g?`<em>${y.g}:</em>`:`<span>${sg(y.s)}${nm(y)}${/\((.*mid|top|.*bottom)\)/.test(y.n)?' ('+y.n.match(/\((.*)\)/)[1]+')':''}</span>`).join('')}</div>`).join('')}</div></div>`).join('');
+const draw=()=>{
+$('rows').innerHTML=R.map((x,i)=>`<div class="row"><button data-i="${i}" aria-label="Round ${x.r}">${x.r}</button><div class="seq">${x.t.map(([h,s])=>`<div>${h?`<em>${t(h)}</em>`:''}${s.map(y=>y.g?`<em>${t(y.g)}:</em>`:`<span>${sg(y.s)}${nm(y)}${/\((.*mid|top|.*bottom)\)/.test(y.n)?' ('+y.n.match(/\((.*)\)/)[1]+')':''}</span>`).join('')}</div>`).join('')}</div></div>`).join('');
+$('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No turno 1 do round 30, o pet usa a pot no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${t(h)}</b><p>${t(p)}</p></span></div>`).join('');
+};
 $('rows').onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);$('fight').scrollIntoView()}};
-$('cp').onclick=async()=>{const t='PLAYBOOK VIVAL\n'+R.map(x=>`\nR${x.r}\n`+x.t.map(([h,s])=>(h?h+': ':'')+s.map(y=>y.g?`[${y.g}]`:nm(y)+(y.n?` (${y.n})`:'')).join(' > ')).join('\n')).join('\n');
- try{await navigator.clipboard.writeText(t);$('cp').textContent='Copiado'}catch{$('cp').textContent='Não deu para copiar'}setTimeout(()=>$('cp').textContent='Copiar para o time',2000)};
-$('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No turno 1 do round 30, o pet usa a pot no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${h}</b><p>${p}</p></span></div>`).join('');
+$('cp').onclick=async()=>{const out='PLAYBOOK VIVAL\n'+R.map(x=>`\nR${x.r}\n`+x.t.map(([h,s])=>(h?t(h)+': ':'')+s.map(y=>y.g?`[${t(y.g)}]`:nm(y)+(y.n?` (${t(y.n)})`:'')).join(' > ')).join('\n')).join('\n');
+ try{await navigator.clipboard.writeText(out);$('cp').textContent=t('Copiado')}catch{$('cp').textContent=t('Não deu para copiar')}setTimeout(()=>$('cp').textContent=t('Copiar para o time'),2000)};
 const from=()=>R.findIndex(x=>'#r'+x.r===location.hash);
 addEventListener('hashchange',()=>{const i=from();if(i>=0&&i!==cur)show(i)});
-const h=from(),sv=get('vival-r',0);show(h>=0?h:R[sv]?sv:0);
+const fixed=[...document.querySelectorAll('[data-t]')].map(e=>[e,e.innerHTML]);
+function setLang(l){
+ lang=l==='en'?'en':'pt';put('vival-lang',lang);document.documentElement.lang=lang==='en'?'en':'pt-BR';
+ fixed.forEach(([e,x])=>e.innerHTML=t(x));$('nav').setAttribute('aria-label',t('Escolher round'));
+ document.querySelectorAll('#lg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+ draw();show(cur);
+}
+$('lg').onclick=e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)};
+const h=from(),sv=get('vival-r',0);cur=h>=0?h:R[sv]?sv:0;setLang(get('vival-lang','pt'));
 }
 </script></body></html>
