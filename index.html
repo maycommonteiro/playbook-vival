@@ -47,7 +47,7 @@ nav button:focus-visible{outline:0;text-decoration:underline;text-underline-offs
 <g fill="#072129"><path d="M1108 430Q1126 260 1088 150L1112 158Q1122 100 1106 40L1134 100Q1150 60 1180 30Q1158 120 1160 190Q1158 320 1190 430Z"/><path d="M1010 60Q1050 0 1120 12T1200 0V150Q1160 128 1130 142T1070 118T1010 60Z"/><path d="M0 430V360Q40 330 70 372Q100 340 130 380Q180 360 200 430Z"/></g>
 <path d="M0 395Q300 365 600 388T1200 378V430H0Z" fill="#04121d"/>
 </svg>
-<div class="in"><div class="lg" id="lg" role="group" aria-label="Idioma / Language"><button data-l="pt" lang="pt-BR" aria-label="Português">PT</button><button data-l="en" lang="en" aria-label="English">EN</button></div><h1>Playbook Vival</h1><p data-t>Rounds 23 a 30. Até o 27 você controla o campo; do 28 em diante, seca a mana do inimigo antes de travar.</p><nav id="nav" aria-label="Escolher round"></nav></div>
+<div class="in"><div class="lg" id="lg" role="group" aria-label="Idioma / Language"><button data-l="pt" lang="pt-BR" aria-label="Português">PT</button><button data-l="en" lang="en" aria-label="English">EN</button></div><h1>Playbook Vival</h1><p data-t>Rounds 23 a 30. Até o 26 você controla o campo; do 27 em diante, o foco é secar a mana do inimigo.</p><nav id="nav" aria-label="Escolher round"></nav></div>
 </header>
 
 <style>
@@ -104,7 +104,7 @@ h3{font-size:25px;margin-bottom:12px}
 const $=i=>document.getElementById(i);
 // Textos em inglês: a chave é o texto em português.
 const E={
- "Rounds 23 a 30. Até o 27 você controla o campo; do 28 em diante, seca a mana do inimigo antes de travar.": "Rounds 23 to 30. Up to 27 you control the field; from 28 on, drain the enemy’s mana before you lock.",
+ "Rounds 23 a 30. Até o 26 você controla o campo; do 27 em diante, o foco é secar a mana do inimigo.": "Rounds 23 to 30. Up to 26 you control the field; from 27 on, the focus is draining the enemy’s mana.",
  "Anterior": "Previous",
  "Próximo": "Next",
  "Desmarcar": "Uncheck all",
@@ -137,6 +137,7 @@ const E={
  "felfs (elfas)": "felfs (female elves)",
  "Por 1 turno, na abertura": "For 1 turn, as the opener",
  "Na abertura": "As the opener",
+ "Depois do Stun": "After the Stun",
  "Só hypno lock, do início ao fim": "Hypno lock only, start to finish",
  "Turno 1": "Turn 1",
  "Turno 2": "Turn 2",
@@ -162,11 +163,11 @@ const E={
  "Frailty IV": "Frailty IV",
  "Protect IV": "Protect IV",
  "Pet super lento e pots": "Super slow pet and pots",
- "Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.": "Puts the target to sleep. The base of every round. IV in rounds 28 and 29; the level isn’t given for the others.",
+ "Faz o alvo dormir. É a base de todos os rounds, menos o 27. IV nos rounds 28 e 29; nos outros, o nível não foi informado.": "Puts the target to sleep. The base of every round except 27. IV in rounds 28 and 29; the level isn’t given for the others.",
  "Entra nos rounds 23, 24 e 25, só depois que os cents morrem.": "Used in rounds 23, 24 and 25, only after the cents die.",
  "II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.": "II in rounds 27 and 29. IV in rounds 25 and 30; in 30, two in the same turn.",
  "Tira HP e mana. Rounds 28, 29 e 30.": "Takes HP and mana. Rounds 28, 29 and 30.",
- "Tira mana. Rounds 28, 29 e 30.": "Takes mana. Rounds 28, 29 and 30.",
+ "Tira mana. Rounds 27, 28, 29 e 30.": "Takes mana. Rounds 27, 28, 29 and 30.",
  "Abre os rounds 28 e 29. No 29, o nível não foi informado.": "Opens rounds 28 and 29. The level isn’t given for 29.",
  "No turno 1 do round 30, o pet usa a pot no cent.": "In turn 1 of round 30, the pet uses the pot on the cent.",
  "Escolher round": "Choose a round"
@@ -182,7 +183,7 @@ const R=[
 {r:24,f:[['cent',3,'cents',1],['hum',4,'humans'],['regu',3,'regus']],t:[['',cents]],o:'r24 is 3 regus, 4 hum, 3 cent, i do same hyplock then swap to chaos once cents die'},
 {r:25,f:[['cent',3,'cents homens',1],['hum',1,'human mulher'],['regu',6,'regus']],t:[['',[a('ST','IV','Por 1 turno, na abertura'),...cents]]],o:'r25 is 6 regus, 3 mcent, 1 fhum. here I stun IV for 1 round, hyplock till all cent die, then chaos'},
 {r:26,f:[['cent',4,'cents do MW2'],['hum',4,'humans mulheres'],['borg',2,'borgs do MW2']],t:[['',[a('HY','','Só hypno lock, do início ao fim')]]],o:'r26 is 2 mw2 borgs, 4 mw2 cent, 4 fhum here just hyplock'},
-{r:27,f:[],t:[['',[a('ST','II','Na abertura'),lock]]],o:'r27 stun II then hyp lock'},
+{r:27,f:[],t:[['',[a('ST','II','Na abertura'),a('FR','IV','Depois do Stun')]]],o:'r27 stun II then Frailty IV'},
 {r:28,f:[['felf',0,'felfs (elfas)']],t:[['Turno 1',[a('PR','IV'),a('DR','','Alvo: elf do meio-topo (top mid)'),a('HY','IV','Quem usa: human')]],['Turno 2',[a('DR','','Alvo: felf do topo (top)'),a('DR','','Alvo: felf de baixo (bottom)'),a('FR','IV','Quem usa: human')]],['Turno 3',[D(),D(),a('FR','IV','Alvo: 2ª felf de baixo para cima (2nd bottom)')]]],o:'1 protect iv, drain top mid elf hum hyp iv\n2 drain top felf drain bottom felf hum frail iv\n3 2x drain + frailty iv 2nd bottom felf'},
 {r:29,f:[],t:[['Turno 1',[a('PR'),D(),a('ST','II')]],['Turno 2',dd(a('FR','IV'))],['Turno 3',dd(a('FR','IV'))],['Turno 4',dd(a('HY','IV'))]],o:'r29 protect, drain, stun II\ndrain drain frailty iv\ndrain drain frailty iv\ndrain drain hyp iv'},
 {r:30,f:[],t:[['Turno 1',[D(),a('ST','IV'),a('ST','IV'),a('PT','','Usa a pot no cent')]],['Turno 2',[a('FR','IV')]],['Turno 3',[a('FR','IV')]],['Fechamento',[g('Todos ficaram sem mana'),a('HY','','Trave com Hypnotize')]]],o:'r30 1 - drain 2x stun iv, super slow pet to pot cent\n2 - frailty iv\n3 - frailty iv\nx - hyp when everone is out of mana'}];
@@ -214,7 +215,7 @@ addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key
 $('plan').onclick=e=>{const b=e.target.closest('.act');if(!b)return;const k=b.dataset.k;done.has(k)?done.delete(k):done.add(k);b.setAttribute('aria-pressed',done.has(k));put('vival-done',[...done])};
 const draw=()=>{
 $('rows').innerHTML=R.map((x,i)=>`<div class="row"><button data-i="${i}" aria-label="Round ${x.r}">${x.r}</button><div class="seq">${x.t.map(([h,s])=>`<div>${h?`<em>${t(h)}</em>`:''}${s.map(y=>y.g?`<em>${t(y.g)}:</em>`:`<span>${sg(y.s)}${nm(y)}${/\((.*mid|top|.*bottom)\)/.test(y.n)?' ('+y.n.match(/\((.*)\)/)[1]+')':''}</span>`).join('')}</div>`).join('')}</div></div>`).join('');
-$('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No turno 1 do round 30, o pet usa a pot no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${t(h)}</b><p>${t(p)}</p></span></div>`).join('');
+$('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds, menos o 27. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 27, 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No turno 1 do round 30, o pet usa a pot no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${t(h)}</b><p>${t(p)}</p></span></div>`).join('');
 };
 $('rows').onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);$('fight').scrollIntoView()}};
 $('cp').onclick=async()=>{const out='PLAYBOOK VIVAL\n'+R.map(x=>`\nR${x.r}\n`+x.t.map(([h,s])=>(h?t(h)+': ':'')+s.map(y=>y.g?`[${t(y.g)}]`:nm(y)+(y.n?` (${t(y.n)})`:'')).join(' > ')).join('\n')).join('\n');
