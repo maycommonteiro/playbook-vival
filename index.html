@@ -42,7 +42,7 @@ nav button:focus-visible{outline:0;text-decoration:underline;text-underline-offs
 <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#04121d"/><stop offset="1" stop-color="#1d6464"/></linearGradient><linearGradient id="mo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbeec7"/><stop offset="1" stop-color="#d9ae62"/></linearGradient></defs>
 <rect width="1200" height="430" fill="url(#sk)"/>
 <circle cx="880" cy="165" r="150" fill="#e9c988" opacity=".1"/><circle cx="880" cy="165" r="104" fill="url(#mo)"/><g fill="#c89d56" opacity=".45"><ellipse cx="848" cy="138" rx="22" ry="17"/><ellipse cx="912" cy="196" rx="30" ry="20"/><circle cx="922" cy="122" r="10"/></g>
-<g fill="#f4efe0"><circle cx="260" cy="34" r="1.2"/><circle cx="1090" cy="50" r="1.8"/><circle cx="1150" cy="130" r="1.2"/></g>
+<g fill="#f4efe0"><circle cx="1090" cy="50" r="1.8"/><circle cx="1150" cy="130" r="1.2"/></g>
 <path d="M0 300Q120 210 250 270T520 250T780 275T1010 235T1200 280V430H0Z" fill="#1a5558"/>
 <path d="M745 330V205Q745 95 880 95T1015 205V330H968V212Q968 142 880 142T792 212V330Z" fill="#0d3540"/>
 <path d="M745 330V205Q745 95 880 95V108Q760 108 760 208V330Z" fill="#2e6a6c"/><path d="M858 86H902L894 146H866Z" fill="#164450"/><path d="M730 322H806V338H730ZM954 322H1030V338H954Z" fill="#164450"/>
@@ -68,6 +68,7 @@ h3{font-size:25px;margin-bottom:12px}
 .act:hover{border-color:var(--gold)}.act strong{display:block;font-size:19px;line-height:1.25}.act small{font-size:15px;color:var(--soft);display:block;line-height:1.4}
 .act .tx{flex:1}.ck{flex:none;width:26px;height:26px;border:2px solid var(--soft);border-radius:50%}
 .act[aria-pressed=true]{opacity:.55}.act[aria-pressed=true] .ck{border-color:var(--ctl);background:var(--ctl) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-9' fill='none' stroke='%2304121d' stroke-width='3'/%3E%3C/svg%3E")}
+.wn{border:2px solid var(--pet);background:#e79a861f;border-radius:12px;padding:14px 16px;margin-bottom:22px}.wn b{color:var(--pet);font-size:18px}.wn p{margin-top:2px}
 .gate{display:flex;align-items:center;gap:12px;margin:12px 0 4px;color:var(--gold);font-weight:800}.gate::before,.gate::after{content:"";flex:1;height:1px;background:var(--gold);opacity:.5}
 .og{margin-top:22px;font-size:15px;color:var(--soft)}.og q{display:block;white-space:pre-line;font:20px/1.25 VT323,monospace;color:var(--ink);quotes:none;margin-top:4px;overflow-wrap:anywhere}
 @media(max-width:680px){.go{grid-template-columns:minmax(0,1fr)}.foe svg{width:92px;height:92px}}
@@ -79,6 +80,7 @@ h3{font-size:25px;margin-bottom:12px}
 #bg article{display:grid;grid-template-columns:112px minmax(0,1fr);gap:4px 18px;align-content:start;background:#ffffff0c;border:1px solid var(--line);border-radius:16px;padding:16px}
 #bg svg{width:112px;height:112px;border-radius:14px}#bg h3{margin:4px 0 2px;font-size:29px}#bg .ak{color:var(--soft);font-size:15px;line-height:1.4}
 #bg dl{grid-column:1/-1;margin:10px 0 0;display:grid;gap:12px}#bg dt{color:var(--gold);font-weight:800;font-size:15px}#bg dd{margin:2px 0 0;line-height:1.45}
+.bo{color:var(--gold);font-weight:800}
 .hn{color:var(--soft);margin-top:12px}
 .st{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;border-block:1px solid var(--line);padding-block:12px}#bg .st dt{color:var(--soft);font-weight:400;font-size:14px}#bg .st dd{font:26px/1 VT323,monospace;margin-top:3px}
 .no{margin:4px 0 8px}.no b{color:var(--ctl)}.br{display:grid;grid-template-columns:84px minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:15px;line-height:1.75}.br i{height:9px;border-radius:5px;background:#ffffff14;overflow:hidden}.br u{display:block;height:100%;border-radius:5px;background:var(--gold)}.br u.lo{background:var(--ctl)}.br u.hi{background:var(--pet)}.br b{font:21px/1 VT323,monospace;text-align:right}
@@ -120,7 +122,6 @@ h3{font-size:25px;margin-bottom:12px}
 </style>
 <section id="prep"><div class="in"><h2 data-t>O que levar para a luta</h2><div class="gl" id="gl"></div></div></section>
 <section id="conf"><div class="in"><h2 data-t>Confirme antes de entrar</h2><ul>
-<li data-t><b>Composição:</b> o setup não lista os inimigos dos rounds 29 e 30.</li>
 <li data-t><b>Três ações por turno:</b> nos rounds 28 a 30, li cada linha como as ações do time no mesmo turno, e “hum” no round 28 como o human do seu time.</li>
 <li data-t><b>Round 28, turno 3:</b> “2nd bottom felf” pode ser o alvo só do Frailty IV ou também dos dois Drain. Aqui está só no Frailty.</li>
 <li data-t><b>Round 30:</b> os turnos 2 e 3 citam apenas Frailty IV. As outras ações do time não foram informadas. Li “everyone” como todos os inimigos sem mana.</li>
@@ -143,7 +144,6 @@ const E={
  "Não deu para copiar": "Couldn’t copy",
  "O que levar para a luta": "What to bring to the fight",
  "Confirme antes de entrar": "Check before you go in",
- "<b>Composição:</b> o setup não lista os inimigos dos rounds 29 e 30.": "<b>Enemy lineup:</b> the setup doesn’t list the enemies for rounds 29 and 30.",
  "<b>Três ações por turno:</b> nos rounds 28 a 30, li cada linha como as ações do time no mesmo turno, e “hum” no round 28 como o human do seu time.": "<b>Three actions per turn:</b> in rounds 28 to 30, each line is read as the team’s actions in the same turn, and “hum” in round 28 as the human on your team.",
  "<b>Round 28, turno 3:</b> “2nd bottom felf” pode ser o alvo só do Frailty IV ou também dos dois Drain. Aqui está só no Frailty.": "<b>Round 28, turn 3:</b> “2nd bottom felf” could be the target of Frailty IV alone or of both Drains too. Here it is only on Frailty.",
  "<b>Round 30:</b> os turnos 2 e 3 citam apenas Frailty IV. As outras ações do time não foram informadas. Li “everyone” como todos os inimigos sem mana.": "<b>Round 30:</b> turns 2 and 3 only mention Frailty IV. The team’s other actions weren’t given. “Everyone” is read as every enemy being out of mana.",
@@ -177,7 +177,9 @@ const E={
  "Alvo: felf do topo (top)": "Target: top felf",
  "Alvo: felf de baixo (bottom)": "Target: bottom felf",
  "Alvo: 2ª felf de baixo para cima (2nd bottom)": "Target: 2nd bottom felf",
- "Usa a pot no cent": "Uses the pot on the cent",
+ "Tank, com menos de 220 de speed: usa pot ou heal no cent": "Tank, under 220 speed: pots or heals the cent",
+ "Leve pelo menos 1 pet tank com menos de 220 de speed para usar pot ou heal no centaur. O Shell Shocker tem 220; sem esse pet, o round pode ser comprometido.": "Bring at least 1 tank pet with less than 220 speed to pot or heal the centaur. Shell Shocker has 220; without this pet, the round can fall apart.",
+ "Essencial neste round": "Essential for this round",
  "Todos ficaram sem mana": "Everyone is out of mana",
  "Trave com Hypnotize": "Lock with Hypnotize",
  "Precisam morrer antes do Chaos": "Must die before you use Chaos",
@@ -196,7 +198,7 @@ const E={
  "Tira HP e mana. Rounds 28, 29 e 30.": "Takes HP and mana. Rounds 28, 29 and 30.",
  "Tira mana. Rounds 27, 28, 29 e 30.": "Takes mana. Rounds 27, 28, 29 and 30.",
  "Abre os rounds 28 e 29. No 29, o nível não foi informado.": "Opens rounds 28 and 29. The level isn’t given for 29.",
- "No turno 1 do round 30, o pet usa a pot no cent.": "In turn 1 of round 30, the pet uses the pot on the cent.",
+ "No round 30, precisa ser tank e ter menos de 220 de speed, para usar pot ou heal no cent.": "In round 30, it must be a tank with less than 220 speed, to pot or heal the cent.",
  "HP": "HP",
  "Mana": "Mana",
  "Ataque": "Attack",
@@ -212,6 +214,11 @@ const E={
  "Último": "Last",
  "<b>Humie</b>Precisa ser o mais lento dos 5, sem ficar abaixo do mínimo de speed": "<b>Humie</b>Must be the slowest of the 5, without dropping below the minimum speed",
  "Todos com Chaos Resist 120+ e Speed 1211+. O humie é o mais lento dos 5.": "Everyone needs Chaos Resist 120+ and Speed 1211+. The humie is the slowest of the 5.",
+ "flamavian (boss)": "flamavian (boss)",
+ "Boss do round 30": "Round 30 boss",
+ "Boss dos rounds 29 e 30": "Boss of rounds 29 and 30",
+ "shell shocker (boss)": "shell shocker (boss)",
+ "flamavians (boss)": "flamavians (boss)",
  "Escolher round": "Choose a round",
  "Rounds": "Rounds",
  "Bestiário": "Bestiary",
@@ -241,10 +248,36 @@ const R=[
 {r:26,f:[['elf',4,'melfs (cents do MW2)'],['hum',4,'fumans (humans mulheres)'],['borg',2,'dorgs (borgs do MW2)']],t:[['',[a('HY','','Só hypno lock, do início ao fim')]]],o:'r26 is 2 mw2 borgs, 4 mw2 cent, 4 fhum here just hyplock'},
 {r:27,f:[['borg',4,'dorgs (borgs do MW2)'],['elf',6,'melfs (elfs)']],t:[['',[a('ST','II','Na abertura'),a('FR','IV','Depois do Stun'),lock]]],o:'4x Mw2 borgs e 6x Elfs\nr27 stun II, frailty, then hyp lock'},
 {r:28,f:[['elf',5,'melfs (elfs)'],['felf',5,'felfs (elfas)']],t:[['Turno 1',[a('PR','IV'),a('DR','','Alvo: felf do meio (mid)'),a('HY','IV','Quem usa: human')]],['Turno 2',[a('DR','','Alvo: felf do topo (top)'),a('DR','','Alvo: felf de baixo (bottom)'),a('FR','IV','Quem usa: human')]],['Turno 3',[D(),D(),a('FR','IV','Alvo: 2ª felf de baixo para cima (2nd bottom)')]]],o:'5x Felfs 5x Elfs\n1 protect iv, drain mid felf hum hyp iv\n2 drain top felf drain bottom felf hum frail iv\n3 2x drain + frailty iv 2nd bottom felf'},
-{r:29,f:[],t:[['Turno 1',[a('PR'),D(),a('ST','II')]],['Turno 2',dd(a('FR','IV'))],['Turno 3',dd(a('FR','IV'))],['Turno 4',dd(a('HY','IV'))]],o:'r29 protect, drain, stun II\ndrain drain frailty iv\ndrain drain frailty iv\ndrain drain hyp iv'},
-{r:30,f:[],t:[['Turno 1',[D(),a('ST','IV'),a('ST','IV'),a('PT','','Usa a pot no cent')]],['Turno 2',[a('FR','IV')]],['Turno 3',[a('FR','IV')]],['Fechamento',[g('Todos ficaram sem mana'),a('HY','','Trave com Hypnotize')]]],o:'r30 1 - drain 2x stun iv, super slow pet to pot cent\n2 - frailty iv\n3 - frailty iv\nx - hyp when everone is out of mana'}];
+{r:29,f:[['flam',1,'flamavian (boss)'],['felf',5,'felfs (elfas)'],['borg',2,'dorgs (borgs do MW2)'],['elf',2,'melfs (elfs)']],t:[['Turno 1',[a('PR'),D(),a('ST','II')]],['Turno 2',dd(a('FR','IV'))],['Turno 3',dd(a('FR','IV'))],['Turno 4',dd(a('HY','IV'))]],o:'boss Flamavian, 5 felf, 2 dorg, 2 melf\nr29 protect, drain, stun II\ndrain drain frailty iv\ndrain drain frailty iv\ndrain drain hyp iv'},
+{r:30,w:'Leve pelo menos 1 pet tank com menos de 220 de speed para usar pot ou heal no centaur. O Shell Shocker tem 220; sem esse pet, o round pode ser comprometido.',f:[['shell',1,'shell shocker (boss)'],['flam',3,'flamavians (boss)'],['elf',6,'melfs (elfs)']],t:[['Turno 1',[D(),a('ST','IV'),a('ST','IV'),a('PT','','Tank, com menos de 220 de speed: usa pot ou heal no cent')]],['Turno 2',[a('FR','IV')]],['Turno 3',[a('FR','IV')]],['Fechamento',[g('Todos ficaram sem mana'),a('HY','','Trave com Hypnotize')]]],o:'3x Flamavian boss, 1 boss Shell shocker, 6 melf\nr30 1 - drain 2x stun iv, super slow pet to pot cent\n2 - frailty iv\n3 - frailty iv\nx - hyp when everone is out of mana'}];
 // Ícones originais desenhados para este playbook.
 const P={
+shell:`<defs><radialGradient id="gshell" cx=".62" cy=".3" r=".9"><stop stop-color="#3f7f9a"/><stop offset="1" stop-color="#0b2136"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#gshell)"/><circle cx="18" cy="22" r="4" fill="#bdeef0" opacity=".25"/><circle cx="30" cy="12" r="2.500" fill="#bdeef0" opacity=".3"/><circle cx="110" cy="78" r="3" fill="#bdeef0" opacity=".3"/>
+<ellipse cx="58" cy="111" rx="50" ry="5" fill="#000" opacity=".35"/>
+<path d="M18 84Q4 88 2 104Q12 98 24 98Z" fill="#1d6a78"/>
+<g fill="#175463"><path d="M34 86L30 108H44L48 88Z"/><path d="M68 88L72 108H86L82 86Z"/></g>
+<path d="M66 78Q84 80 86 58Q86 38 88 28Q92 14 106 16Q118 20 117 31L112 35L101 36Q100 46 102 58Q104 84 82 96H62Z" fill="#37a3ac"/>
+<path d="M66 78Q84 80 86 58Q86 38 88 28Q91 18 98 16Q92 28 93 44Q96 74 76 86Z" fill="#1f7683"/>
+<path d="M101 36Q100 46 102 58Q104 84 82 96H74Q96 82 96 60Q95 44 97 36Z" fill="#c9f0dc"/><path d="M96 45h4.500M96 53h5M96 61h6M95 69h6M92 77h7M87 85h7" stroke="#7dbfb2" stroke-width="1.600"/>
+<path d="M88 28L79 20L90 21ZM87 38L77 32L88 31ZM86 50L76 45L87 42ZM92 18L88 7L99 15Z" fill="#9ff0e6"/>
+<path d="M101 36L112 35L117 31L116 35Q110 40 101 39Z" fill="#175463"/><path d="M99 22L108 25L106 28Q101 28 99 25Z" fill="#08222b"/><circle cx="104" cy="25.500" r="1.500" fill="#ffd27a"/><circle cx="114" cy="26" r="1" fill="#08222b"/>
+<path d="M14 82Q50 98 88 82L86 92Q50 104 20 94Z" fill="#37a3ac"/>
+<path d="M18 90L12 110H30L36 94Z" fill="#37a3ac"/><path d="M18 90L12 110H18L25 92Z" fill="#1f7683"/><path d="M74 92L78 110H96L88 88Z" fill="#37a3ac"/><path d="M74 92L78 110H84L81 90Z" fill="#1f7683"/>
+<path d="M12 110l2.500-5 2.500 5ZM19 110l2.500-5 2.500 5ZM78 110l2.500-5 2.500 5ZM86 110l2.500-5 2.500 5Z" fill="#eaf6e9"/>
+<g fill="#a99a7e"><path d="M14 66L4 52L24 56ZM24 50L20 30L38 42ZM42 40L46 18L58 38ZM62 40L74 24L74 48Z"/></g><g fill="#efe4c6"><path d="M14 62L4 52L24 56ZM29 47L20 30L38 42ZM50 39L46 18L58 38ZM68 44L74 24L74 48Z"/></g>
+<path d="M10 84Q10 38 48 36Q86 40 88 82Q50 98 10 84Z" fill="#d8c79c"/><path d="M10 84Q10 38 48 36Q26 52 30 89Q18 87 10 84Z" fill="#94835f"/>
+<path d="M36 52L52 46L66 54L64 70L48 76L34 68Z" fill="#b79f6c"/><path d="M36 52L52 46L66 54L50 60Z" fill="#f3e8c4"/><path d="M50 60L66 54L64 70L48 76Z" fill="#cdb67f"/>
+<path d="M34 68L48 76L48 91M66 54L78 52M64 70L86 74M36 52L24 48M34 68L12 72" stroke="#75653f" stroke-width="2.200" fill="none"/>
+<path d="M10 80Q50 94 88 78V84Q50 100 10 87Z" fill="#6fe3dd"/><path d="M10 80Q50 94 88 78V80.500Q50 96 10 82.500Z" fill="#d3fff8"/>`,
+flam:`<defs><radialGradient id="gflam" cx=".62" cy=".3" r=".9"><stop stop-color="#8c3a52"/><stop offset="1" stop-color="#1f1030"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#gflam)"/><circle cx="60" cy="56" r="46" fill="#ff9a4a" opacity=".18"/><g ><path d="M58 62Q40 60 30 44Q22 30 26 10Q16 16 14 26Q10 20 11 10Q0 26 5 42Q1 40 0 35Q-1 56 13 68Q8 69 4 66Q12 82 28 84Q24 87 19 87Q36 96 56 84Z" fill="#d9431e"/><path d="M58 64Q42 64 31 50Q24 40 25 24Q18 32 19 42Q14 38 13 30Q9 46 20 58Q15 58 11 54Q16 70 32 74Q28 77 24 76Q38 86 57 78Z" fill="#f98a2b"/><path d="M58 66Q44 67 34 56Q28 50 28 40Q23 50 32 62Q28 62 25 60Q32 70 42 71Q48 76 58 74Z" fill="#ffd160"/></g><g transform="matrix(-1 0 0 1 120 0)"><path d="M58 62Q40 60 30 44Q22 30 26 10Q16 16 14 26Q10 20 11 10Q0 26 5 42Q1 40 0 35Q-1 56 13 68Q8 69 4 66Q12 82 28 84Q24 87 19 87Q36 96 56 84Z" fill="#d9431e"/><path d="M58 64Q42 64 31 50Q24 40 25 24Q18 32 19 42Q14 38 13 30Q9 46 20 58Q15 58 11 54Q16 70 32 74Q28 77 24 76Q38 86 57 78Z" fill="#f98a2b"/><path d="M58 66Q44 67 34 56Q28 50 28 40Q23 50 32 62Q28 62 25 60Q32 70 42 71Q48 76 58 74Z" fill="#ffd160"/></g>
+<path d="M60 74Q44 92 40 116Q50 108 53 98Q54 110 60 119Q66 110 67 98Q70 108 80 116Q76 92 60 74Z" fill="#d9431e"/><path d="M60 78Q50 92 49 104Q55 99 57 93Q58 102 60 109Q62 102 63 93Q65 99 71 104Q70 92 60 78Z" fill="#ffb23f"/>
+<path d="M46 58Q44 44 50 34H70Q76 44 74 58Q74 80 60 92Q46 80 46 58Z" fill="#f26a22"/><path d="M46 58Q44 44 50 34H60Q52 60 60 92Q46 80 46 58Z" fill="#c23a1a"/>
+<path d="M52 58Q56 64 60 58Q64 64 68 58Q68 74 60 84Q52 74 52 58Z" fill="#ffc34d"/><path d="M54 68Q57 73 60 68Q63 73 66 68Q65 76 60 82Q55 76 54 68Z" fill="#fff0b0"/>
+<path d="M60 24Q48 16 50 2Q56 6 58 12Q58 4 63 -1Q64 6 64 12Q68 6 73 5Q72 16 60 24Z" fill="#ffb23f"/><path d="M60 22Q54 14 55 8Q59 11 60 15Q62 9 66 9Q66 16 60 22Z" fill="#fff0b0"/>
+<path d="M44 32Q44 16 60 15Q76 16 76 32Q74 46 60 50Q46 46 44 32Z" fill="#f98a2b"/><path d="M44 32Q44 16 60 15Q50 28 56 49Q46 45 44 32Z" fill="#d9531f"/>
+<path d="M46 28L58 33L56 37Q49 37 46 32ZM74 28L62 33L64 37Q71 37 74 32Z" fill="#3a0f14"/><circle cx="53" cy="33.500" r="1.900" fill="#fff0b0"/><circle cx="67" cy="33.500" r="1.900" fill="#fff0b0"/>
+<path d="M54 37Q60 32 66 37L60 52Z" fill="#ffe08a"/><path d="M60 34.500Q63 34.500 66 37L60 52Z" fill="#d99a35"/>
+<path d="M22 100l3-6 2 6-2.500 4ZM96 98l3-7 2 7-2.500 4ZM88 108l2-4 1.500 4-1.800 3Z" fill="#ffb23f"/>`,
 morg:`<defs><radialGradient id="gmorg" cx=".62" cy=".3" r=".9"><stop stop-color="#b0683f"/><stop offset="1" stop-color="#2c1a22"/></radialGradient></defs><rect width="120" height="120" rx="16" fill="url(#gmorg)"/><path d="M14 120L20 86Q60 66 100 86L106 120Z" fill="#8a4a30"/><path d="M14 120L20 86Q38 76 58 76Q42 96 46 120Z" fill="#5f2f22"/>
 <path d="M44 82L60 92L76 82L82 120H38Z" fill="#3d4550"/><path d="M60 92L76 82L82 120H60Z" fill="#5b6673"/><circle cx="60" cy="106" r="7.500" fill="#1b2027"/><circle cx="60" cy="106" r="4.500" fill="#ff7b3d"/><circle cx="61.500" cy="104.500" r="1.600" fill="#ffe0b0"/>
 <path d="M2 106Q0 72 28 66Q46 70 46 90L36 108Q20 98 8 114Z" fill="#59636f"/><path d="M2 106Q0 72 28 66Q42 69 45 82Q18 78 7 110Z" fill="#8d99a6"/><path d="M10 78L4 60L20 69ZM24 67L24 50L36 68Z" fill="#c9d1d8"/>
@@ -331,6 +364,8 @@ const B=[
 {k:'borg',n:'Dorg',a:'MW2 borg',v:[1567500,250000,110000,0,1210],z:[0,0,0,0,82,97,97,225,97,83,225,100],d:'No round 26, só hypno lock. No 27, Stun II, Frailty IV e hypno lock.'},
 {k:'elf',n:'Melf',a:'elf, male elf, MW2 cent',v:[1127500,350000,109973,23,1100],z:[0,0,0,0,0,102,97,111,97,83,225,42],d:'No round 26, só hypno lock. No 27, Stun II, Frailty IV e hypno lock.'},
 {k:'felf',n:'Felf',a:'female elf',v:[2667500,650000,55000,47,990],z:[0,0,0,0,0,97,97,121,225,83,225,8],d:'No round 28, Drain na do meio no turno 1, na do topo e na de baixo no turno 2, e Frailty IV na 2nd bottom no turno 3.'},
+{k:'shell',n:'Shell Shocker',a:'',boss:'Boss do round 30',d:'Leve pelo menos 1 pet tank com menos de 220 de speed para usar pot ou heal no centaur. O Shell Shocker tem 220; sem esse pet, o round pode ser comprometido.',v:[15647500,1650000,55000,57,220],z:[0,0,0,0,0,111,116,225,97,225,225,43]},
+{k:'flam',n:'Flamavian',a:'',boss:'Boss dos rounds 29 e 30',v:[4647500,650000,55000,22,2530],z:[0,0,0,0,0,97,97,111,225,111,225,17]},
 {k:'morg',n:'Morg',a:'borg, male borg',v:[675000,150000,108000,0,5400],z:[0,0,0,0,78,0,56,83,71,0,115,100]},
 {k:'cent',n:'Ment',a:'male cent, cent, mcent',s:'Heal, Purge, Multi Shot',d:'Espere todos morrerem antes de trocar o Hypnotize por Chaos, nos rounds 23, 24 e 25.'},
 {k:'hum',n:'Fuman',a:'female human, hum, fhum, humie',d:'Mantenha travada com Hypnotize. Nos rounds 23 a 25, troque para Chaos quando os cents morrerem.'}];
@@ -347,7 +382,7 @@ function show(i){
  document.querySelectorAll('#nav button').forEach((b,j)=>b.setAttribute('aria-current',j===i));
  $('rt').textContent='Round '+x.r;$('pv').disabled=!i;$('nx').disabled=i===7;$('og').textContent=x.o;
  $('foe').innerHTML=x.f.length?x.f.map(([p,n,l,k])=>`<div>${spr(p)}<span><b>${n?`<i>${n}</i> `:''}${t(l)}</b>${k?`<span class="k">${t('Precisam morrer antes do Chaos')}</span>`:''}${n?'':`<span class="none">${t('Quantidade não informada no setup')}</span>`}</span></div>`).join(''):`<p class="none">${t('O setup não informa a composição deste round.')}</p>`;
- $('plan').innerHTML=x.t.map(([h,s],ti)=>`<div class="turn"><h3>${t(h||'O que fazer')}</h3>${s.map((y,k)=>y.g?`<div class="gate">${t(y.g)}</div>`:`<button class="act" data-k="${x.r}-${ti}-${k}" aria-pressed="${done.has(x.r+'-'+ti+'-'+k)}">${sg(y.s)}<span class="tx"><strong>${nm(y)}</strong>${y.n?`<small>${t(y.n)}</small>`:''}</span><span class="ck"></span></button>`).join('')}</div>`).join('');
+ $('plan').innerHTML=(x.w?`<div class="wn"><b>${t('Essencial neste round')}</b><p>${t(x.w)}</p></div>`:'')+x.t.map(([h,s],ti)=>`<div class="turn"><h3>${t(h||'O que fazer')}</h3>${s.map((y,k)=>y.g?`<div class="gate">${t(y.g)}</div>`:`<button class="act" data-k="${x.r}-${ti}-${k}" aria-pressed="${done.has(x.r+'-'+ti+'-'+k)}">${sg(y.s)}<span class="tx"><strong>${nm(y)}</strong>${y.n?`<small>${t(y.n)}</small>`:''}</span><span class="ck"></span></button>`).join('')}</div>`).join('');
 }
 const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function res(z){
@@ -356,8 +391,8 @@ function res(z){
 }
 function beasts(){
  const q=norm($('q').value.trim()).replace(/^(round|r)\s*(?=\d)/,'');
- const L=B.map(b=>({...b,w:R.flatMap((x,i)=>x.f.filter(y=>y[0]===b.k).map(y=>[i,x.r,y[1]]))})).filter(b=>!q||(/^\d+$/.test(q)?b.w.some(w=>w[1]==q):norm([b.n,b.a,b.s||''].join(' ')).includes(q)));
- $('bg').innerHTML=L.map(b=>`<article>${spr(b.k)}<div><h3>${b.n}</h3><div class="ak">${t('Também chamado de')}: ${b.a}</div></div><dl>${b.w.length?`<div><dt>${t('Aparece em')}</dt><dd class="rs">${b.w.map(w=>`<button data-i="${w[0]}" aria-label="Round ${w[1]}: ${w[2]}"><b>${w[1]}</b>×${w[2]}</button>`).join('')}</dd></div>`:''}${b.v?`<div class="st">${['HP','Mana','Ataque','Defesa','Velocidade'].map((x,i)=>`<div><dt>${t(x)}</dt><dd>${b.v[i].toLocaleString(lang==='en'?'en-US':'pt-BR')}</dd></div>`).join('')}</div>${res(b.z)}`:`<div class="ak">${t('Ficha ainda não registrada.')}</div>`}${b.s?`<div><dt>${t('Skills')}</dt><dd>${b.s}</dd></div>`:''}${b.d?`<div><dt>${t('Como lidar')}</dt><dd>${t(b.d)}</dd></div>`:''}</dl></article>`).join('')||`<p>${t('Nenhum inimigo encontrado. Tente outro nome ou número de round.')}</p>`;
+ const L=B.map(b=>({...b,w:R.flatMap((x,i)=>x.f.filter(y=>y[0]===b.k).map(y=>[i,x.r,y[1]]))})).filter(b=>!q||(/^\d+$/.test(q)?b.w.some(w=>w[1]==q):norm([b.n,b.a,b.s||'',b.boss?'boss':''].join(' ')).includes(q)));
+ $('bg').innerHTML=L.map(b=>`<article>${spr(b.k)}<div><h3>${b.n}</h3>${b.boss?`<div class="bo">${t(b.boss)}</div>`:''}${b.a?`<div class="ak">${t('Também chamado de')}: ${b.a}</div>`:''}</div><dl>${b.w.length?`<div><dt>${t('Aparece em')}</dt><dd class="rs">${b.w.map(w=>`<button data-i="${w[0]}" aria-label="Round ${w[1]}: ${w[2]}"><b>${w[1]}</b>×${w[2]}</button>`).join('')}</dd></div>`:''}${b.v?`<div class="st">${['HP','Mana','Ataque','Defesa','Velocidade'].map((x,i)=>`<div><dt>${t(x)}</dt><dd>${b.v[i].toLocaleString(lang==='en'?'en-US':'pt-BR')}</dd></div>`).join('')}</div>${res(b.z)}`:`<div class="ak">${t('Ficha ainda não registrada.')}</div>`}${b.s?`<div><dt>${t('Skills')}</dt><dd>${b.s}</dd></div>`:''}${b.d?`<div><dt>${t('Como lidar')}</dt><dd>${t(b.d)}</dd></div>`:''}</dl></article>`).join('')||`<p>${t('Nenhum inimigo encontrado. Tente outro nome ou número de round.')}</p>`;
 }
 function view(v){document.body.dataset.view=v;document.querySelectorAll('#tb button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v))}
 $('tb').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v==='b'){location.hash='bestiario';view('b')}else go(cur)};
@@ -371,10 +406,10 @@ addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.target.id===
 $('plan').onclick=e=>{const b=e.target.closest('.act');if(!b)return;const k=b.dataset.k;done.has(k)?done.delete(k):done.add(k);b.setAttribute('aria-pressed',done.has(k));put('vival-done',[...done])};
 const draw=()=>{
 $('rows').innerHTML=R.map((x,i)=>`<div class="row"><button data-i="${i}" aria-label="Round ${x.r}">${x.r}</button><div class="seq">${x.t.map(([h,s])=>`<div>${h?`<em>${t(h)}</em>`:''}${s.map(y=>y.g?`<em>${t(y.g)}:</em>`:`<span>${sg(y.s)}${nm(y)}${/\((.*mid|top|.*bottom)\)/.test(y.n)?' ('+y.n.match(/\((.*)\)/)[1]+')':''}</span>`).join('')}</div>`).join('')}</div></div>`).join('');
-$('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 27, 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No turno 1 do round 30, o pet usa a pot no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${t(h)}</b><p>${t(p)}</p></span></div>`).join('');
+$('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 27, 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No round 30, precisa ser tank e ter menos de 220 de speed, para usar pot ou heal no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${t(h)}</b><p>${t(p)}</p></span></div>`).join('');
 };
 $('rows').onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);$('fight').scrollIntoView()}};
-$('cp').onclick=async()=>{const out='PLAYBOOK VIVAL\n'+t('Todos com Chaos Resist 120+ e Speed 1211+. O humie é o mais lento dos 5.')+'\n'+R.map(x=>`\nR${x.r}\n`+x.t.map(([h,s])=>(h?t(h)+': ':'')+s.map(y=>y.g?`[${t(y.g)}]`:nm(y)+(y.n?` (${t(y.n)})`:'')).join(' > ')).join('\n')).join('\n');
+$('cp').onclick=async()=>{const out='PLAYBOOK VIVAL\n'+t('Todos com Chaos Resist 120+ e Speed 1211+. O humie é o mais lento dos 5.')+'\n'+R.map(x=>`\nR${x.r}\n`+(x.w?'! '+t(x.w)+'\n':'')+x.t.map(([h,s])=>(h?t(h)+': ':'')+s.map(y=>y.g?`[${t(y.g)}]`:nm(y)+(y.n?` (${t(y.n)})`:'')).join(' > ')).join('\n')).join('\n');
  try{await navigator.clipboard.writeText(out);$('cp').textContent=t('Copiado')}catch{$('cp').textContent=t('Não deu para copiar')}setTimeout(()=>$('cp').textContent=t('Copiar para o time'),2000)};
 const from=()=>R.findIndex(x=>'#r'+x.r===location.hash);
 addEventListener('hashchange',()=>{if(location.hash==='#bestiario')return view('b');const i=from();if(i>=0||!location.hash)view('r');if(i>=0&&i!==cur)show(i)});
