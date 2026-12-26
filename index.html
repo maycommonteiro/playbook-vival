@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Playbook Vival R23–R30</title>
+<meta name="claude:search" content="Playbook em português para os rounds 23 a 30 do Vival no Myth War Online. A pessoa escolhe o round numa fileira de pedras rúnicas, segue as ações de cada turno, marca o que já fez e copia o resumo para o time. Visual de noite na floresta com dourado e pergaminho. Também é um guia, strategy guide ou cola de batalha.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&family=Nunito:wght@400;600;800&family=VT323&display=swap">
+<style>
+:root{color-scheme:dark;--night:#04121d;--deep:#0a2230;--line:#2a4a55;--ink:#f4efe0;--soft:#b9c6c3;--gold:#dcb673;--paper:#f3ecdb;--brown:#2e2313;--umber:#6d5227;--ctl:#7fd0b2;--mana:#dcb673;--def:#93b9ea;--pet:#e79a86}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,46px)}p{margin:0;max-width:66ch}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.in{max-width:1120px;margin:auto;padding-inline:clamp(16px,5vw,56px)}
+.sg{flex:none;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:7px;font:22px/1 VT323,monospace;color:#04121d;background:var(--c)}
+.ctl{--c:var(--ctl)}.mana{--c:var(--mana)}.def{--c:var(--def)}.pet{--c:var(--pet)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{position:relative;isolation:isolate;overflow:hidden;background:#0a2c39}
+header>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+header .in{display:flex;flex-direction:column;min-height:clamp(330px,46vh,430px);padding-top:clamp(28px,5vw,52px)}
+h1{font-size:clamp(42px,7vw,68px);text-shadow:0 2px 18px #04121d}
+header p{margin-top:10px;max-width:44ch;font-size:17px;text-shadow:0 1px 10px #04121d}
+nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,1.4vw,16px);align-items:end;margin-top:auto;padding-top:26px}
+nav button{padding:0;height:88px;font:clamp(25px,4vw,36px)/1 VT323,monospace;color:#d9e2da;background:linear-gradient(100deg,#50707a,#2b4650 60%,#1c333d);clip-path:polygon(14% 12%,46% 0,84% 7%,100% 34%,96% 100%,3% 100%,0 40%);transition:height .2s}
+nav button:nth-child(even){clip-path:polygon(8% 20%,38% 3%,72% 0,97% 20%,100% 100%,0 100%,2% 52%)}
+nav button:nth-child(3n){height:98px}
+nav button:hover{background:linear-gradient(100deg,#6b8c93,#34545e)}
+nav button[aria-current=true]{height:122px;color:#2a1c05;background:linear-gradient(100deg,#f8e2ac,#dcb673 55%,#a97d38)}
+nav button:focus-visible{outline:0;text-decoration:underline;text-underline-offset:6px}
+</style>
+<header>
+<svg viewBox="0 0 1200 430" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#04121d"/><stop offset="1" stop-color="#1d6464"/></linearGradient><linearGradient id="mo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbeec7"/><stop offset="1" stop-color="#d9ae62"/></linearGradient></defs>
+<rect width="1200" height="430" fill="url(#sk)"/>
+<circle cx="880" cy="165" r="150" fill="#e9c988" opacity=".1"/><circle cx="880" cy="165" r="104" fill="url(#mo)"/><g fill="#c89d56" opacity=".45"><ellipse cx="848" cy="138" rx="22" ry="17"/><ellipse cx="912" cy="196" rx="30" ry="20"/><circle cx="922" cy="122" r="10"/></g>
+<g fill="#f4efe0"><circle cx="90" cy="60" r="1.6"/><circle cx="260" cy="34" r="1.2"/><circle cx="470" cy="76" r="1.8"/><circle cx="610" cy="40" r="1.3"/><circle cx="700" cy="110" r="1.5"/><circle cx="1090" cy="50" r="1.8"/><circle cx="1150" cy="130" r="1.2"/></g>
+<path d="M0 300Q120 210 250 270T520 250T780 275T1010 235T1200 280V430H0Z" fill="#1a5558"/>
+<path d="M745 330V205Q745 95 880 95T1015 205V330H968V212Q968 142 880 142T792 212V330Z" fill="#0d3540"/>
+<path d="M745 330V205Q745 95 880 95V108Q760 108 760 208V330Z" fill="#2e6a6c"/><path d="M858 86H902L894 146H866Z" fill="#164450"/><path d="M730 322H806V338H730ZM954 322H1030V338H954Z" fill="#164450"/>
+<path d="M0 345Q170 290 360 330T720 326T1200 318V430H0Z" fill="#0c3138"/>
+<g fill="#072129"><path d="M1108 430Q1126 260 1088 150L1112 158Q1122 100 1106 40L1134 100Q1150 60 1180 30Q1158 120 1160 190Q1158 320 1190 430Z"/><path d="M1010 60Q1050 0 1120 12T1200 0V150Q1160 128 1130 142T1070 118T1010 60Z"/><path d="M0 430V360Q40 330 70 372Q100 340 130 380Q180 360 200 430Z"/></g>
+<path d="M0 395Q300 365 600 388T1200 378V430H0Z" fill="#04121d"/>
+</svg>
+<div class="in"><h1>Playbook Vival</h1><p>Rounds 23 a 30. Até o 27 você controla o campo; do 28 em diante, seca a mana do inimigo antes de travar.</p><nav id="nav" aria-label="Escolher round"></nav></div>
+</header>
+
+<style>
+#fight{background:linear-gradient(var(--deep),var(--night));border-top:3px solid var(--gold);padding-block:clamp(26px,4vw,46px) clamp(40px,6vw,72px)}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.mv{display:flex;flex-wrap:wrap;gap:8px}.mv button,.cp{border:1px solid var(--gold);border-radius:8px;padding:8px 18px;font-weight:800;color:var(--gold)}
+.mv button:hover{background:#dcb67322}.mv button:disabled{opacity:.35;cursor:default}
+.go{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(24px,4vw,52px);margin-top:26px}
+h3{font-size:25px;margin-bottom:12px}
+.foe{display:grid;gap:14px}.foe>div{border-bottom:1px solid var(--line);padding-bottom:12px}
+.foe svg{width:38px;height:46px;margin-right:2px}.foe b{display:block;font-size:17px}.foe .k{color:var(--gold)}
+.none{color:var(--soft)}
+.turn+.turn{margin-top:20px}.turn>h3{color:var(--gold)}
+.act{display:flex;gap:14px;align-items:center;width:100%;text-align:left;padding:11px 14px;background:#ffffff0c;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+.act:hover{border-color:var(--gold)}.act strong{display:block;font-size:19px;line-height:1.25}.act small{font-size:15px;color:var(--soft);display:block;line-height:1.4}
+.act .tx{flex:1}.ck{flex:none;width:26px;height:26px;border:2px solid var(--soft);border-radius:50%}
+.act[aria-pressed=true]{opacity:.55}.act[aria-pressed=true] .ck{border-color:var(--ctl);background:var(--ctl) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-9' fill='none' stroke='%2304121d' stroke-width='3'/%3E%3C/svg%3E")}
+.gate{display:flex;align-items:center;gap:12px;margin:12px 0 4px;color:var(--gold);font-weight:800}.gate::before,.gate::after{content:"";flex:1;height:1px;background:var(--gold);opacity:.5}
+.og{margin-top:22px;font-size:15px;color:var(--soft)}.og q{display:block;white-space:pre-line;font:20px/1.25 VT323,monospace;color:var(--ink);quotes:none;margin-top:4px;overflow-wrap:anywhere}
+@media(max-width:680px){.go{grid-template-columns:minmax(0,1fr)}.foe svg{width:32px;height:39px}}
+</style>
+<main id="fight"><div class="in"><div class="top"><h2 id="rt"></h2><div class="mv"><button id="pv">Anterior</button><button id="nx">Próximo</button><button id="cl">Desmarcar</button></div></div>
+<div class="go"><section><h3>Inimigos</h3><div class="foe" id="foe"></div><div class="og">No seu setup<q id="og"></q></div></section><section id="plan"></section></div></div></main>
+
+<style>
+#cola{background:var(--paper);color:var(--brown);padding-block:clamp(40px,6vw,72px)}
+#cola .cp{border-color:var(--umber);color:var(--umber)}#cola :focus-visible{outline-color:var(--umber)}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:6px 18px;padding:14px 0;border-top:1px solid #c9b88f;align-items:start}
+#rows{margin-top:24px;border-bottom:1px solid #c9b88f}
+.row>button{font:38px/1 VT323,monospace;color:var(--umber);text-align:left;padding:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.seq{display:grid;gap:8px}.seq>div{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;min-height:34px}
+.seq span{display:inline-flex;gap:7px;align-items:center;font-weight:600}.seq em{font-style:normal;color:var(--umber);font-weight:800}
+.seq .sg{width:28px;height:28px;font-size:19px;font-weight:400}
+</style>
+<section id="cola"><div class="in"><div class="top"><h2>A cola dos oito rounds</h2><button class="cp" id="cp">Copiar para o time</button></div><div id="rows"></div></div></section>
+
+<style>
+#prep{background:#123c36;padding-block:clamp(40px,6vw,72px)}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:0 36px;margin-top:22px}
+.gl div{display:flex;gap:14px;padding:14px 0;border-top:1px solid #3a6a60}.gl b{display:block;font-size:18px}.gl p{font-size:15.5px;color:#d5e2da}
+#conf{padding-block:clamp(40px,6vw,72px)}#conf ul{margin:20px 0 0;padding-left:20px;display:grid;gap:12px;max-width:74ch}#conf li::marker{color:var(--gold)}
+</style>
+<section id="prep"><div class="in"><h2>O que levar para a luta</h2><div class="gl" id="gl"></div></div></section>
+<section id="conf"><div class="in"><h2>Confirme antes de entrar</h2><ul>
+<li><b>Composição:</b> o setup não lista os inimigos dos rounds 27, 29 e 30. No 28, só cita os felfs que são alvo.</li>
+<li><b>Três ações por turno:</b> nos rounds 28 a 30, li cada linha como as ações do time no mesmo turno, e “hum” no round 28 como o human do seu time.</li>
+<li><b>Round 28, turno 3:</b> “2nd bottom felf” pode ser o alvo só do Frailty IV ou também dos dois Drain. Aqui está só no Frailty.</li>
+<li><b>Round 30:</b> os turnos 2 e 3 citam apenas Frailty IV. As outras ações do time não foram informadas. Li “everyone” como todos os inimigos sem mana.</li>
+<li><b>Regu:</b> mantive a abreviação porque não encontrei o nome completo desse inimigo.</li>
+</ul></div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const S={HY:['Hypnotize','ctl'],CH:['Chaos','ctl'],ST:['Stun','ctl'],DR:['Drain','mana'],FR:['Frailty','mana'],PR:['Protect','def'],PT:['Pet super lento','pet']};
+const a=(s,l='',n='')=>({s,l,n}),g=t=>({g:t});
+const lock=a('HY','','Hypno lock: mantenha os inimigos travados');
+const cents=[lock,g('Todos os cents morreram'),a('CH','','Troque o Hypnotize por Chaos')];
+const D=()=>a('DR'),dd=x=>[D(),D(),x];
+const R=[
+{r:23,f:[['cent',5,'cents homens',1],['hum',4,'humans mulheres'],['regu',1,'regu']],t:[['',cents]],o:'r23 is 1 regues, 4 fhum, 5 male cent\nhere I just hypno lock until all cents dies then chaos'},
+{r:24,f:[['cent',3,'cents',1],['hum',4,'humans'],['regu',3,'regus']],t:[['',cents]],o:'r24 is 3 regus, 4 hum, 3 cent, i do same hyplock then swap to chaos once cents die'},
+{r:25,f:[['cent',3,'cents homens',1],['hum',1,'human mulher'],['regu',6,'regus']],t:[['',[a('ST','IV','Por 1 turno, na abertura'),...cents]]],o:'r25 is 6 regus, 3 mcent, 1 fhum. here I stun IV for 1 round, hyplock till all cent die, then chaos'},
+{r:26,f:[['cent',4,'cents do MW2'],['hum',4,'humans mulheres'],['borg',2,'borgs do MW2']],t:[['',[a('HY','','Só hypno lock, do início ao fim')]]],o:'r26 is 2 mw2 borgs, 4 mw2 cent, 4 fhum here just hyplock'},
+{r:27,f:[],t:[['',[a('ST','II','Na abertura'),lock]]],o:'r27 stun II then hyp lock'},
+{r:28,f:[['felf',0,'felfs (elfas)']],t:[['Turno 1',[a('PR','IV'),a('DR','','Alvo: elf do meio-topo (top mid)'),a('HY','IV','Quem usa: human')]],['Turno 2',[a('DR','','Alvo: felf do topo (top)'),a('DR','','Alvo: felf de baixo (bottom)'),a('FR','IV','Quem usa: human')]],['Turno 3',[D(),D(),a('FR','IV','Alvo: 2ª felf de baixo para cima (2nd bottom)')]]],o:'1 protect iv, drain top mid elf hum hyp iv\n2 drain top felf drain bottom felf hum frail iv\n3 2x drain + frailty iv 2nd bottom felf'},
+{r:29,f:[],t:[['Turno 1',[a('PR'),D(),a('ST','II')]],['Turno 2',dd(a('FR','IV'))],['Turno 3',dd(a('FR','IV'))],['Turno 4',dd(a('HY','IV'))]],o:'r29 protect, drain, stun II\ndrain drain frailty iv\ndrain drain frailty iv\ndrain drain hyp iv'},
+{r:30,f:[],t:[['Turno 1',[D(),a('ST','IV'),a('ST','IV'),a('PT','','Usa a pot no cent')]],['Turno 2',[a('FR','IV')]],['Turno 3',[a('FR','IV')]],['Fechamento',[g('Todos ficaram sem mana'),a('HY','','Trave com Hypnotize')]]],o:'r30 1 - drain 2x stun iv, super slow pet to pot cent\n2 - frailty iv\n3 - frailty iv\nx - hyp when everone is out of mana'}];
+const P={
+cent:'<g fill="#c98d55"><ellipse cx="23" cy="32" rx="13" ry="7"/><path d="M11 34h4v13h-4zM17 36h3v11h-3zM27 36h3v11h-3zM32 33h4v14h-4zM10 29Q3 32 5 43Q8 36 13 34Z"/></g><path d="M27 31V18Q33 14 38 18V33Z" fill="#e5b68a"/><circle cx="33" cy="11" r="5.5" fill="#f0c9a0"/><path d="M27 11Q28 3 35 5Q30 8 28 16Z" fill="#6a3f20"/>',
+hum:'<path d="M8 47Q8 24 20 24T32 47Z" fill="#6f9bd6"/><path d="M20 24Q32 24 32 47H22Z" fill="#4a73ad"/><circle cx="20" cy="14" r="8" fill="#f0c9a0"/><path d="M11 17Q9 4 20 4T29 17Q25 9 20 10T11 17Z" fill="#8a4b2a"/><path d="M34 20h3v22h-3zM31 36h9v3h-9z" fill="#dfe8ea"/>',
+borg:'<path d="M3 47V29Q3 21 12 21H28Q37 21 37 29V47Z" fill="#8f5a4c"/><path d="M20 21H28Q37 21 37 29V47H20Z" fill="#6d4036"/><rect x="12" y="8" width="16" height="15" rx="5" fill="#c98f7a"/><path d="M12 12Q4 11 5 2Q9 8 15 8ZM28 12Q36 11 35 2Q31 8 25 8Z" fill="#efe4c8"/>',
+regu:'<path d="M20 3L35 12V28Q35 40 20 47Q5 40 5 28V12Z" fill="#7d8f73"/><path d="M20 3L35 12V28Q35 40 20 47Z" fill="#5a6e58"/><path d="M20 15L27 25L20 35L13 25Z" fill="#e8dfbd"/>',
+felf:'<path d="M9 47Q9 25 20 25T31 47Z" fill="#7fb58d"/><path d="M10 14L1 9L11 20ZM30 14L39 9L29 20Z" fill="#f0c9a0"/><path d="M10 34Q7 4 20 4T30 34Z" fill="#e8d28f"/><ellipse cx="20" cy="16" rx="7" ry="8.5" fill="#f6d9b8"/>'};
+const spr=t=>`<svg viewBox="0 0 40 50" aria-hidden="true">${P[t]}</svg>`;
+const sg=s=>`<i class="sg ${S[s][1]}" style="font-style:normal" aria-hidden="true">${s}</i>`;
+const nm=x=>S[x.s][0]+(x.l?' '+x.l:'');
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const done=new Set(get('vival-done',[]));
+let cur=0;
+$('nav').innerHTML=R.map((x,i)=>`<button data-i="${i}" aria-label="Round ${x.r}">${x.r}</button>`).join('');
+function show(i){
+ cur=i;const x=R[i];put('vival-r',i);
+ document.querySelectorAll('#nav button').forEach((b,j)=>b.setAttribute('aria-current',j===i));
+ $('rt').textContent='Round '+x.r;$('pv').disabled=!i;$('nx').disabled=i===7;$('og').textContent=x.o;
+ $('foe').innerHTML=x.f.length?x.f.map(([t,n,l,k])=>`<div>${spr(t).repeat(n||1)}<b>${n?n+' ':''}${l}</b>${k?'<span class="k">Precisam morrer antes do Chaos</span>':''}${n?'':'<span class="none">Quantidade não informada no setup</span>'}</div>`).join(''):'<p class="none">O setup não informa a composição deste round.</p>';
+ $('plan').innerHTML=x.t.map(([h,s],ti)=>`<div class="turn"><h3>${h||'O que fazer'}</h3>${s.map((y,k)=>y.g?`<div class="gate">${y.g}</div>`:`<button class="act" data-k="${x.r}-${ti}-${k}" aria-pressed="${done.has(x.r+'-'+ti+'-'+k)}">${sg(y.s)}<span class="tx"><strong>${nm(y)}</strong>${y.n?`<small>${y.n}</small>`:''}</span><span class="ck"></span></button>`).join('')}</div>`).join('');
+}
+const go=i=>{if(i<0||i>7)return;if(location.hash!=='#r'+R[i].r)location.hash='r'+R[i].r;show(i)};
+$('cl').onclick=()=>{[...done].filter(k=>k.startsWith(R[cur].r+'-')).forEach(k=>done.delete(k));put('vival-done',[...done]);show(cur)};
+$('nav').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)};
+$('pv').onclick=()=>go(cur-1);$('nx').onclick=()=>go(cur+1);
+addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
+$('plan').onclick=e=>{const b=e.target.closest('.act');if(!b)return;const k=b.dataset.k;done.has(k)?done.delete(k):done.add(k);b.setAttribute('aria-pressed',done.has(k));put('vival-done',[...done])};
+$('rows').innerHTML=R.map((x,i)=>`<div class="row"><button data-i="${i}" aria-label="Abrir round ${x.r}">${x.r}</button><div class="seq">${x.t.map(([h,s])=>`<div>${h?`<em>${h}</em>`:''}${s.map(y=>y.g?`<em>${y.g}:</em>`:`<span>${sg(y.s)}${nm(y)}${/\((.*mid|top|.*bottom)\)/.test(y.n)?' ('+y.n.match(/\((.*)\)/)[1]+')':''}</span>`).join('')}</div>`).join('')}</div></div>`).join('');
+$('rows').onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);$('fight').scrollIntoView()}};
+$('cp').onclick=async()=>{const t='PLAYBOOK VIVAL\n'+R.map(x=>`\nR${x.r}\n`+x.t.map(([h,s])=>(h?h+': ':'')+s.map(y=>y.g?`[${y.g}]`:nm(y)+(y.n?` (${y.n})`:'')).join(' > ')).join('\n')).join('\n');
+ try{await navigator.clipboard.writeText(t);$('cp').textContent='Copiado'}catch{$('cp').textContent='Não deu para copiar'}setTimeout(()=>$('cp').textContent='Copiar para o time',2000)};
+$('gl').innerHTML=[['HY','Hypnotize','Faz o alvo dormir. É a base de todos os rounds. IV nos rounds 28 e 29; nos outros, o nível não foi informado.'],['CH','Chaos','Entra nos rounds 23, 24 e 25, só depois que os cents morrem.'],['ST','Stun II e IV','II nos rounds 27 e 29. IV nos rounds 25 e 30; no 30, são dois no mesmo turno.'],['DR','Drain','Tira HP e mana. Rounds 28, 29 e 30.'],['FR','Frailty IV','Tira mana. Rounds 28, 29 e 30.'],['PR','Protect IV','Abre os rounds 28 e 29. No 29, o nível não foi informado.'],['PT','Pet super lento e pots','No turno 1 do round 30, o pet usa a pot no cent.']].map(([s,h,p])=>`<div>${sg(s)}<span><b>${h}</b><p>${p}</p></span></div>`).join('');
+const from=()=>R.findIndex(x=>'#r'+x.r===location.hash);
+addEventListener('hashchange',()=>{const i=from();if(i>=0&&i!==cur)show(i)});
+const h=from(),sv=get('vival-r',0);show(h>=0?h:R[sv]?sv:0);
+}
+</script></body></html>
